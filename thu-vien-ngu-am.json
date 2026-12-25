@@ -1,0 +1,7383 @@
+[
+ {
+  "id": "na-001",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：双唇、不送气、清、塞音。___",
+  "answer": [
+   "b"
+  ],
+  "explain": "b [双唇、不送气、清、塞音].",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-002",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：双唇、送气、清、塞音。___",
+  "answer": [
+   "p"
+  ],
+  "explain": "p [双唇、送气、清、塞音].",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-003",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：双唇、浊、鼻音。___",
+  "answer": [
+   "m"
+  ],
+  "explain": "m [双唇、浊、鼻音].",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-004",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：唇齿、清、擦音。___",
+  "answer": [
+   "f"
+  ],
+  "explain": "f [唇齿、清、擦音].",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-005",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌尖前、不送气、清、塞擦音。___",
+  "answer": [
+   "z"
+  ],
+  "explain": "z [舌尖前、不送气、清、塞擦音].",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-006",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌尖前、送气、清、塞擦音。___",
+  "answer": [
+   "c"
+  ],
+  "explain": "c [舌尖前、送气、清、塞擦音].",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-007",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌尖前、清、擦音。___",
+  "answer": [
+   "s"
+  ],
+  "explain": "s [舌尖前、清、擦音].",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-008",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌尖中、不送气、清、塞音。___",
+  "answer": [
+   "d"
+  ],
+  "explain": "d [舌尖中、不送气、清、塞音].",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-009",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌尖中、送气、清、塞音。___",
+  "answer": [
+   "t"
+  ],
+  "explain": "t [舌尖中、送气、清、塞音].",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-010",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌尖中、浊、鼻音。___",
+  "answer": [
+   "n"
+  ],
+  "explain": "n [舌尖中、浊、鼻音].",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-011",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌尖中、浊、边音。___",
+  "answer": [
+   "l"
+  ],
+  "explain": "l [舌尖中、浊、边音].",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-012",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌尖后、不送气、清、塞擦音。___",
+  "answer": [
+   "zh"
+  ],
+  "explain": "zh [舌尖后、不送气、清、塞擦音].",
+  "source": "Trang 53"
+ },
+ {
+  "id": "na-013",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌尖后、送气、清、塞擦音。___",
+  "answer": [
+   "ch"
+  ],
+  "explain": "ch [舌尖后、送气、清、塞擦音].",
+  "source": "Trang 53"
+ },
+ {
+  "id": "na-014",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌尖后、清、擦音。___",
+  "answer": [
+   "sh"
+  ],
+  "explain": "sh [舌尖后、清、擦音].",
+  "source": "Trang 53"
+ },
+ {
+  "id": "na-015",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌尖后、浊、擦音。___",
+  "answer": [
+   "r"
+  ],
+  "explain": "r [舌尖后、浊、擦音].",
+  "source": "Trang 53"
+ },
+ {
+  "id": "na-016",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌面前、不送气、清、塞擦音。___",
+  "answer": [
+   "j"
+  ],
+  "explain": "j [舌面前、不送气、清、塞擦音].",
+  "source": "Trang 53"
+ },
+ {
+  "id": "na-017",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌面前、送气、清、塞擦音。___",
+  "answer": [
+   "q"
+  ],
+  "explain": "q [舌面前、送气、清、塞擦音].",
+  "source": "Trang 53"
+ },
+ {
+  "id": "na-018",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌面前、清、擦音。___",
+  "answer": [
+   "x"
+  ],
+  "explain": "x [舌面前、清、擦音].",
+  "source": "Trang 53"
+ },
+ {
+  "id": "na-019",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌面后、不送气、清、塞音。___",
+  "answer": [
+   "g"
+  ],
+  "explain": "g [舌面后、不送气、清、塞音].",
+  "source": "Trang 53"
+ },
+ {
+  "id": "na-020",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌面后、送气、清、塞音。___",
+  "answer": [
+   "k"
+  ],
+  "explain": "k [舌面后、送气、清、塞音].",
+  "source": "Trang 53"
+ },
+ {
+  "id": "na-021",
+  "topic": "声母和辅音",
+  "type": "fill",
+  "question": "根据描写写出声母：舌面后、清、擦音。___",
+  "answer": [
+   "h"
+  ],
+  "explain": "h [舌面后、清、擦音].",
+  "source": "Trang 53"
+ },
+ {
+  "id": "na-022",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 f 的发音部位是___。",
+  "options": [
+   "唇齿",
+   "舌尖前",
+   "舌面前",
+   "舌面后"
+  ],
+  "answer": "唇齿",
+  "explain": "f: 唇齿、清、擦音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-023",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 s 的发音部位是___。",
+  "options": [
+   "舌尖中",
+   "舌尖前",
+   "舌尖后",
+   "舌面前"
+  ],
+  "answer": "舌尖前",
+  "explain": "s: 舌尖前、清、擦音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-024",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 t 的发音部位是___。",
+  "options": [
+   "双唇",
+   "舌尖中",
+   "舌面前",
+   "舌面后"
+  ],
+  "answer": "舌尖中",
+  "explain": "t: 舌尖中、送气、清、塞音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-025",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 l 的发音部位是___。",
+  "options": [
+   "双唇",
+   "舌尖中",
+   "舌尖后",
+   "舌面前"
+  ],
+  "answer": "舌尖中",
+  "explain": "l: 舌尖中、浊、边音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-026",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 r 的发音部位是___。",
+  "options": [
+   "唇齿",
+   "舌尖前",
+   "舌尖后",
+   "舌面前"
+  ],
+  "answer": "舌尖后",
+  "explain": "r: 舌尖后、浊、擦音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-027",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 x 的发音部位是___。",
+  "options": [
+   "唇齿",
+   "舌尖中",
+   "舌尖后",
+   "舌面前"
+  ],
+  "answer": "舌面前",
+  "explain": "x: 舌面前、清、擦音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-028",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 k 的发音部位是___。",
+  "options": [
+   "唇齿",
+   "舌尖中",
+   "舌尖后",
+   "舌面后"
+  ],
+  "answer": "舌面后",
+  "explain": "k: 舌面后、送气、清、塞音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-029",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 c 的发音部位是___。",
+  "options": [
+   "唇齿",
+   "舌尖前",
+   "舌尖后",
+   "舌面后"
+  ],
+  "answer": "舌尖前",
+  "explain": "c: 舌尖前、送气、清、塞擦音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-030",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 b 的发音方法是___。",
+  "options": [
+   "不送气、清、塞擦音",
+   "不送气、清、塞音",
+   "送气、清、塞擦音",
+   "送气、清、塞音"
+  ],
+  "answer": "不送气、清、塞音",
+  "explain": "b: 双唇、不送气、清、塞音.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-031",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 z 的发音方法是___。",
+  "options": [
+   "不送气、清、塞擦音",
+   "不送气、清、塞音",
+   "浊、擦音",
+   "清、擦音"
+  ],
+  "answer": "不送气、清、塞擦音",
+  "explain": "z: 舌尖前、不送气、清、塞擦音.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-032",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 ch 的发音方法是___。",
+  "options": [
+   "不送气、清、塞擦音",
+   "浊、擦音",
+   "送气、清、塞擦音",
+   "送气、清、塞音"
+  ],
+  "answer": "送气、清、塞擦音",
+  "explain": "ch: 舌尖后、送气、清、塞擦音.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-033",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 j 的发音方法是___。",
+  "options": [
+   "不送气、清、塞擦音",
+   "浊、鼻音",
+   "清、擦音",
+   "送气、清、塞音"
+  ],
+  "answer": "不送气、清、塞擦音",
+  "explain": "j: 舌面前、不送气、清、塞擦音.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-034",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 h 的发音方法是___。",
+  "options": [
+   "浊、边音",
+   "清、擦音",
+   "送气、清、塞擦音",
+   "送气、清、塞音"
+  ],
+  "answer": "清、擦音",
+  "explain": "h: 舌面后、清、擦音.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-035",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 r 的发音方法是___。",
+  "options": [
+   "浊、擦音",
+   "浊、鼻音",
+   "清、擦音",
+   "送气、清、塞擦音"
+  ],
+  "answer": "浊、擦音",
+  "explain": "r: 舌尖后、浊、擦音.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-036",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 m 的发音方法是___。",
+  "options": [
+   "不送气、清、塞擦音",
+   "不送气、清、塞音",
+   "浊、擦音",
+   "浊、鼻音"
+  ],
+  "answer": "浊、鼻音",
+  "explain": "m: 双唇、浊、鼻音.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-037",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 l 的发音方法是___。",
+  "options": [
+   "不送气、清、塞擦音",
+   "不送气、清、塞音",
+   "浊、边音",
+   "浊、鼻音"
+  ],
+  "answer": "浊、边音",
+  "explain": "l: 舌尖中、浊、边音.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-038",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "声母 k 的发音方法是___。",
+  "options": [
+   "不送气、清、塞音",
+   "浊、擦音",
+   "浊、边音",
+   "送气、清、塞音"
+  ],
+  "answer": "送气、清、塞音",
+  "explain": "k: 舌面后、送气、清、塞音.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-039",
+  "topic": "声母和辅音",
+  "type": "table",
+  "question": "填写普通话声母总表。没有声母的格子留空。",
+  "cols": [
+   "双唇",
+   "唇齿",
+   "舌尖前",
+   "舌尖中",
+   "舌尖后",
+   "舌面前",
+   "舌面后"
+  ],
+  "rows": [
+   {
+    "label": "不送气清塞音",
+    "answers": [
+     [
+      "b"
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      "d"
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      "g"
+     ]
+    ]
+   },
+   {
+    "label": "送气清塞音",
+    "answers": [
+     [
+      "p"
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      "t"
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      "k"
+     ]
+    ]
+   },
+   {
+    "label": "不送气清塞擦音",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      "z"
+     ],
+     [
+      ""
+     ],
+     [
+      "zh"
+     ],
+     [
+      "j"
+     ],
+     [
+      ""
+     ]
+    ]
+   },
+   {
+    "label": "送气清塞擦音",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      "c"
+     ],
+     [
+      ""
+     ],
+     [
+      "ch"
+     ],
+     [
+      "q"
+     ],
+     [
+      ""
+     ]
+    ]
+   },
+   {
+    "label": "清擦音",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "f"
+     ],
+     [
+      "s"
+     ],
+     [
+      ""
+     ],
+     [
+      "sh"
+     ],
+     [
+      "x"
+     ],
+     [
+      "h"
+     ]
+    ]
+   },
+   {
+    "label": "浊擦音",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      "r"
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ]
+    ]
+   },
+   {
+    "label": "浊鼻音",
+    "answers": [
+     [
+      "m"
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      "n"
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ]
+    ]
+   },
+   {
+    "label": "浊边音",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      "l"
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      ""
+     ]
+    ]
+   }
+  ],
+  "explain": "Tổng cộng 21 thanh mẫu phụ âm. ng là phụ âm nhưng không làm thanh mẫu.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-040",
+  "topic": "声母和辅音",
+  "type": "table",
+  "question": "填写声母表：唇音和舌尖中音、舌面后音。没有声母的格子留空。",
+  "cols": [
+   "双唇",
+   "唇齿",
+   "舌尖中",
+   "舌面后"
+  ],
+  "rows": [
+   {
+    "label": "不送气清塞音",
+    "answers": [
+     [
+      "b"
+     ],
+     [
+      ""
+     ],
+     [
+      "d"
+     ],
+     [
+      "g"
+     ]
+    ]
+   },
+   {
+    "label": "送气清塞音",
+    "answers": [
+     [
+      "p"
+     ],
+     [
+      ""
+     ],
+     [
+      "t"
+     ],
+     [
+      "k"
+     ]
+    ]
+   },
+   {
+    "label": "清擦音",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "f"
+     ],
+     [
+      ""
+     ],
+     [
+      "h"
+     ]
+    ]
+   },
+   {
+    "label": "浊鼻音",
+    "answers": [
+     [
+      "m"
+     ],
+     [
+      ""
+     ],
+     [
+      "n"
+     ],
+     [
+      ""
+     ]
+    ]
+   },
+   {
+    "label": "浊边音",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      ""
+     ],
+     [
+      "l"
+     ],
+     [
+      ""
+     ]
+    ]
+   }
+  ],
+  "explain": "Bảng con của 声母总表, làm trước cho quen.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-041",
+  "topic": "声母和辅音",
+  "type": "table",
+  "question": "填写声母表：舌尖前、舌尖后和舌面前音。没有声母的格子留空。",
+  "cols": [
+   "舌尖前",
+   "舌尖后",
+   "舌面前"
+  ],
+  "rows": [
+   {
+    "label": "不送气清塞擦音",
+    "answers": [
+     [
+      "z"
+     ],
+     [
+      "zh"
+     ],
+     [
+      "j"
+     ]
+    ]
+   },
+   {
+    "label": "送气清塞擦音",
+    "answers": [
+     [
+      "c"
+     ],
+     [
+      "ch"
+     ],
+     [
+      "q"
+     ]
+    ]
+   },
+   {
+    "label": "清擦音",
+    "answers": [
+     [
+      "s"
+     ],
+     [
+      "sh"
+     ],
+     [
+      "x"
+     ]
+    ]
+   },
+   {
+    "label": "浊擦音",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "r"
+     ],
+     [
+      ""
+     ]
+    ]
+   }
+  ],
+  "explain": "Bảng con của 声母总表, làm trước cho quen.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-042",
+  "topic": "声母和辅音",
+  "type": "classify",
+  "question": "按发音部位给声母归类。",
+  "options": [
+   "舌尖前",
+   "舌尖中",
+   "舌尖后",
+   "舌面前"
+  ],
+  "items": [
+   {
+    "text": "z",
+    "answer": "舌尖前"
+   },
+   {
+    "text": "d",
+    "answer": "舌尖中"
+   },
+   {
+    "text": "zh",
+    "answer": "舌尖后"
+   },
+   {
+    "text": "j",
+    "answer": "舌面前"
+   },
+   {
+    "text": "n",
+    "answer": "舌尖中"
+   },
+   {
+    "text": "r",
+    "answer": "舌尖后"
+   },
+   {
+    "text": "x",
+    "answer": "舌面前"
+   },
+   {
+    "text": "s",
+    "answer": "舌尖前"
+   }
+  ],
+  "explain": "z c s / d t n l / zh ch sh r / j q x.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-043",
+  "topic": "声母和辅音",
+  "type": "classify",
+  "question": "按阻碍方式给声母归类。",
+  "options": [
+   "塞音",
+   "擦音",
+   "塞擦音",
+   "鼻音",
+   "边音"
+  ],
+  "items": [
+   {
+    "text": "g",
+    "answer": "塞音"
+   },
+   {
+    "text": "h",
+    "answer": "擦音"
+   },
+   {
+    "text": "q",
+    "answer": "塞擦音"
+   },
+   {
+    "text": "m",
+    "answer": "鼻音"
+   },
+   {
+    "text": "l",
+    "answer": "边音"
+   },
+   {
+    "text": "f",
+    "answer": "擦音"
+   },
+   {
+    "text": "zh",
+    "answer": "塞擦音"
+   },
+   {
+    "text": "t",
+    "answer": "塞音"
+   }
+  ],
+  "explain": "塞音 b p d t g k; 擦音 f h x sh r s; 塞擦音 j q zh ch z c.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-044",
+  "topic": "声母和辅音",
+  "type": "classify",
+  "question": "判断声母是送气音还是不送气音。",
+  "options": [
+   "送气",
+   "不送气"
+  ],
+  "items": [
+   {
+    "text": "b",
+    "answer": "不送气"
+   },
+   {
+    "text": "p",
+    "answer": "送气"
+   },
+   {
+    "text": "c",
+    "answer": "送气"
+   },
+   {
+    "text": "j",
+    "answer": "不送气"
+   },
+   {
+    "text": "ch",
+    "answer": "送气"
+   },
+   {
+    "text": "g",
+    "answer": "不送气"
+   },
+   {
+    "text": "q",
+    "answer": "送气"
+   },
+   {
+    "text": "d",
+    "answer": "不送气"
+   }
+  ],
+  "explain": "Chỉ 塞音 và 塞擦音 mới phân biệt bật hơi.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-045",
+  "topic": "声母和辅音",
+  "type": "classify",
+  "question": "判断辅音是清音还是浊音。",
+  "options": [
+   "清音",
+   "浊音"
+  ],
+  "items": [
+   {
+    "text": "m",
+    "answer": "浊音"
+   },
+   {
+    "text": "p",
+    "answer": "清音"
+   },
+   {
+    "text": "r",
+    "answer": "浊音"
+   },
+   {
+    "text": "sh",
+    "answer": "清音"
+   },
+   {
+    "text": "l",
+    "answer": "浊音"
+   },
+   {
+    "text": "ng",
+    "answer": "浊音"
+   },
+   {
+    "text": "h",
+    "answer": "清音"
+   },
+   {
+    "text": "n",
+    "answer": "浊音"
+   }
+  ],
+  "explain": "Phụ âm đục chỉ có m n l r ng.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-046",
+  "topic": "声母和辅音",
+  "type": "classify",
+  "question": "判断下列音节是不是零声母音节。",
+  "options": [
+   "零声母",
+   "辅音声母"
+  ],
+  "items": [
+   {
+    "text": "爱 ài",
+    "answer": "零声母"
+   },
+   {
+    "text": "文 wén",
+    "answer": "零声母"
+   },
+   {
+    "text": "女 nǚ",
+    "answer": "辅音声母"
+   },
+   {
+    "text": "月 yuè",
+    "answer": "零声母"
+   },
+   {
+    "text": "热 rè",
+    "answer": "辅音声母"
+   },
+   {
+    "text": "英 yīng",
+    "answer": "零声母"
+   }
+  ],
+  "explain": "y, w chỉ là chữ cách âm, không phải thanh mẫu.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-047",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：p t k q",
+  "options": [
+   "k",
+   "p",
+   "q",
+   "t"
+  ],
+  "answer": "q",
+  "explain": "q là 塞擦音; p t k là 塞音 (đều 送气).",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-048",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：s sh x h r",
+  "options": [
+   "h",
+   "r",
+   "s",
+   "sh",
+   "x"
+  ],
+  "answer": "r",
+  "explain": "r là 浊擦音; bốn âm kia là 清擦音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-049",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：z zh j d",
+  "options": [
+   "d",
+   "j",
+   "z",
+   "zh"
+  ],
+  "answer": "d",
+  "explain": "d là 塞音; z zh j là 塞擦音 (đều 不送气).",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-050",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：b d g z",
+  "options": [
+   "b",
+   "d",
+   "g",
+   "z"
+  ],
+  "answer": "z",
+  "explain": "z là 塞擦音; b d g là 塞音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-051",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：m n l b",
+  "options": [
+   "b",
+   "l",
+   "m",
+   "n"
+  ],
+  "answer": "b",
+  "explain": "b là âm trong (清音); m n l là âm đục (浊音).",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-052",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：c ch q t",
+  "options": [
+   "c",
+   "ch",
+   "q",
+   "t"
+  ],
+  "answer": "t",
+  "explain": "t là 塞音; c ch q là 塞擦音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-053",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：d t n z",
+  "options": [
+   "d",
+   "n",
+   "t",
+   "z"
+  ],
+  "answer": "z",
+  "explain": "z là 舌尖前; d t n là 舌尖中.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-054",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：g k h x",
+  "options": [
+   "g",
+   "h",
+   "k",
+   "x"
+  ],
+  "answer": "x",
+  "explain": "x là 舌面前; g k h là 舌面后.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-055",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：p t k g",
+  "options": [
+   "g",
+   "k",
+   "p",
+   "t"
+  ],
+  "answer": "g",
+  "explain": "g không bật hơi; p t k bật hơi (đều là 塞音).",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-056",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：zh ch sh s",
+  "options": [
+   "ch",
+   "s",
+   "sh",
+   "zh"
+  ],
+  "answer": "s",
+  "explain": "s là 舌尖前; zh ch sh là 舌尖后.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-057",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：b p m f",
+  "options": [
+   "b",
+   "f",
+   "m",
+   "p"
+  ],
+  "answer": "f",
+  "explain": "f là 唇齿音; b p m là 双唇音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-058",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：f h s l",
+  "options": [
+   "f",
+   "h",
+   "l",
+   "s"
+  ],
+  "answer": "l",
+  "explain": "l là 浊边音; f h s là 清擦音.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-059",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "找出与其他声母不同类的一个：j q x r",
+  "options": [
+   "j",
+   "q",
+   "r",
+   "x"
+  ],
+  "answer": "r",
+  "explain": "r là 舌尖后; j q x là 舌面前.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-060",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 b 和 p 的异同。",
+  "answer": "相同：都是双唇、清、塞音。\n不同：b 不送气，p 送气。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-061",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 g 和 k 的异同。",
+  "answer": "相同：都是舌面后、清、塞音。\n不同：g 不送气，k 送气。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-062",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 zh 和 ch 的异同。",
+  "answer": "相同：都是舌尖后、清、塞擦音。\n不同：zh 不送气，ch 送气。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-063",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 d 和 t 的异同。",
+  "answer": "相同：都是舌尖中、清、塞音。\n不同：d 不送气，t 送气。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-064",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 ch 和 q 的异同。",
+  "answer": "相同：都是送气、清、塞擦音。\n不同：ch 是舌尖后音，q 是舌面前音。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-065",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 m 和 n 的异同。",
+  "answer": "相同：都是浊、鼻音。\n不同：m 是双唇音，n 是舌尖中音。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-066",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 f 和 h 的异同。",
+  "answer": "相同：都是清、擦音。\n不同：f 是唇齿音，h 是舌面后音。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-067",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 n 和 l 的异同。",
+  "answer": "相同：都是舌尖中、浊音。\n不同：n 是鼻音，气流从鼻腔出来；l 是边音，气流从舌头两边出来。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-068",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 sh 和 r 的异同。",
+  "answer": "相同：都是舌尖后、擦音。\n不同：sh 是清音，r 是浊音。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-069",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 z 和 zh 的异同。",
+  "answer": "相同：都是不送气、清、塞擦音。\n不同：z 是舌尖前音，zh 是舌尖后音。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-070",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 s 和 sh 的异同。",
+  "answer": "相同：都是清、擦音。\n不同：s 是舌尖前音，sh 是舌尖后音。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-071",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 j 和 z 的异同。",
+  "answer": "相同：都是不送气、清、塞擦音。\n不同：j 是舌面前音，z 是舌尖前音。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-072",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "从发音部位和发音方法两方面，比较声母 t 和 c 的异同。",
+  "answer": "相同：都是送气、清音。\n不同：t 是舌尖中、塞音；c 是舌尖前、塞擦音。",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-073",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "汉语拼音 b 的国际音标是___。",
+  "options": [
+   "[b]",
+   "[m]",
+   "[p]",
+   "[pʻ]"
+  ],
+  "answer": "[p]",
+  "explain": "b = [p]. Dấu ʻ là bật hơi.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "na-074",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "汉语拼音 zh 的国际音标是___。",
+  "options": [
+   "[ts]",
+   "[tɕ]",
+   "[tʂ]",
+   "[tʂʻ]"
+  ],
+  "answer": "[tʂ]",
+  "explain": "zh = [tʂ]. Dấu ʻ là bật hơi.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "na-075",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "汉语拼音 sh 的国际音标是___。",
+  "options": [
+   "[s]",
+   "[ɕ]",
+   "[ʂ]",
+   "[ʐ]"
+  ],
+  "answer": "[ʂ]",
+  "explain": "sh = [ʂ]. Dấu ʻ là bật hơi.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "na-076",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "汉语拼音 r 的国际音标是___。",
+  "options": [
+   "[l]",
+   "[z]",
+   "[ʂ]",
+   "[ʐ]"
+  ],
+  "answer": "[ʐ]",
+  "explain": "r = [ʐ]. Dấu ʻ là bật hơi.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "na-077",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "汉语拼音 j 的国际音标是___。",
+  "options": [
+   "[ts]",
+   "[tɕ]",
+   "[tɕʻ]",
+   "[tʂ]"
+  ],
+  "answer": "[tɕ]",
+  "explain": "j = [tɕ]. Dấu ʻ là bật hơi.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "na-078",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "汉语拼音 q 的国际音标是___。",
+  "options": [
+   "[tsʻ]",
+   "[tɕ]",
+   "[tɕʻ]",
+   "[tʂʻ]"
+  ],
+  "answer": "[tɕʻ]",
+  "explain": "q = [tɕʻ]. Dấu ʻ là bật hơi.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "na-079",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "汉语拼音 x 的国际音标是___。",
+  "options": [
+   "[s]",
+   "[x]",
+   "[ɕ]",
+   "[ʂ]"
+  ],
+  "answer": "[ɕ]",
+  "explain": "x = [ɕ]. Dấu ʻ là bật hơi.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "na-080",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "汉语拼音 h 的国际音标是___。",
+  "options": [
+   "[f]",
+   "[k]",
+   "[x]",
+   "[ɕ]"
+  ],
+  "answer": "[x]",
+  "explain": "h = [x]. Dấu ʻ là bật hơi.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "na-081",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "汉语拼音 c 的国际音标是___。",
+  "options": [
+   "[s]",
+   "[ts]",
+   "[tsʻ]",
+   "[tʂʻ]"
+  ],
+  "answer": "[tsʻ]",
+  "explain": "c = [tsʻ]. Dấu ʻ là bật hơi.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "na-082",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "汉语拼音 ng 的国际音标是___。",
+  "options": [
+   "[g]",
+   "[m]",
+   "[n]",
+   "[ŋ]"
+  ],
+  "answer": "[ŋ]",
+  "explain": "ng = [ŋ]. Dấu ʻ là bật hơi.",
+  "source": "Trang 48"
+ },
+ {
+  "id": "na-083",
+  "topic": "韵母和元音",
+  "type": "fill",
+  "question": "根据描写写出单元音：舌面、央、低、不圆唇元音。___",
+  "answer": [
+   "a"
+  ],
+  "explain": "a: 舌面、央、低、不圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-084",
+  "topic": "韵母和元音",
+  "type": "fill",
+  "question": "根据描写写出单元音：舌面、后、半高、圆唇元音。___",
+  "answer": [
+   "o"
+  ],
+  "explain": "o: 舌面、后、半高、圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-085",
+  "topic": "韵母和元音",
+  "type": "fill",
+  "question": "根据描写写出单元音：舌面、后、半高、不圆唇元音。___",
+  "answer": [
+   "e"
+  ],
+  "explain": "e: 舌面、后、半高、不圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-086",
+  "topic": "韵母和元音",
+  "type": "fill",
+  "question": "根据描写写出单元音：舌面、前、半低、不圆唇元音。___",
+  "answer": [
+   "ê",
+   "ê",
+   "e^"
+  ],
+  "explain": "ê: 舌面、前、半低、不圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-087",
+  "topic": "韵母和元音",
+  "type": "fill",
+  "question": "根据描写写出单元音：舌面、前、高、不圆唇元音。___",
+  "answer": [
+   "i"
+  ],
+  "explain": "i: 舌面、前、高、不圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-088",
+  "topic": "韵母和元音",
+  "type": "fill",
+  "question": "根据描写写出单元音：舌面、后、高、圆唇元音。___",
+  "answer": [
+   "u"
+  ],
+  "explain": "u: 舌面、后、高、圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-089",
+  "topic": "韵母和元音",
+  "type": "fill",
+  "question": "根据描写写出单元音：舌面、前、高、圆唇元音。___（字母 v 也算 ü）",
+  "answer": [
+   "ü",
+   "v"
+  ],
+  "explain": "ü: 舌面、前、高、圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-090",
+  "topic": "韵母和元音",
+  "type": "fill",
+  "question": "根据描写写出单元音：卷舌、央、中、不圆唇元音。___",
+  "answer": [
+   "er"
+  ],
+  "explain": "er: 卷舌、央、中、不圆唇元音.",
+  "source": "Trang 68"
+ },
+ {
+  "id": "na-091",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "单元音 a 的正确描写是___。",
+  "options": [
+   "卷舌、央、中、不圆唇元音",
+   "舌尖前、高、不圆唇元音",
+   "舌面、后、高、圆唇元音",
+   "舌面、央、低、不圆唇元音"
+  ],
+  "answer": "舌面、央、低、不圆唇元音",
+  "explain": "a: 舌面、央、低、不圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-092",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "单元音 o 的正确描写是___。",
+  "options": [
+   "舌尖前、高、不圆唇元音",
+   "舌面、前、高、圆唇元音",
+   "舌面、后、半高、圆唇元音",
+   "舌面、后、高、圆唇元音"
+  ],
+  "answer": "舌面、后、半高、圆唇元音",
+  "explain": "o: 舌面、后、半高、圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-093",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "单元音 e 的正确描写是___。",
+  "options": [
+   "舌尖前、高、不圆唇元音",
+   "舌面、前、半低、不圆唇元音",
+   "舌面、前、高、不圆唇元音",
+   "舌面、后、半高、不圆唇元音"
+  ],
+  "answer": "舌面、后、半高、不圆唇元音",
+  "explain": "e: 舌面、后、半高、不圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-094",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "单元音 ê 的正确描写是___。",
+  "options": [
+   "舌尖后、高、不圆唇元音",
+   "舌面、前、半低、不圆唇元音",
+   "舌面、后、高、圆唇元音",
+   "舌面、央、低、不圆唇元音"
+  ],
+  "answer": "舌面、前、半低、不圆唇元音",
+  "explain": "ê: 舌面、前、半低、不圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-095",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "单元音 i 的正确描写是___。",
+  "options": [
+   "舌面、前、高、不圆唇元音",
+   "舌面、前、高、圆唇元音",
+   "舌面、后、半高、不圆唇元音",
+   "舌面、后、高、圆唇元音"
+  ],
+  "answer": "舌面、前、高、不圆唇元音",
+  "explain": "i: 舌面、前、高、不圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-096",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "单元音 u 的正确描写是___。",
+  "options": [
+   "舌面、前、半低、不圆唇元音",
+   "舌面、前、高、圆唇元音",
+   "舌面、后、半高、圆唇元音",
+   "舌面、后、高、圆唇元音"
+  ],
+  "answer": "舌面、后、高、圆唇元音",
+  "explain": "u: 舌面、后、高、圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-097",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "单元音 ü 的正确描写是___。",
+  "options": [
+   "卷舌、央、中、不圆唇元音",
+   "舌面、前、高、不圆唇元音",
+   "舌面、前、高、圆唇元音",
+   "舌面、央、低、不圆唇元音"
+  ],
+  "answer": "舌面、前、高、圆唇元音",
+  "explain": "ü: 舌面、前、高、圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-098",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "单元音 -i[ɿ] 的正确描写是___。",
+  "options": [
+   "舌尖前、高、不圆唇元音",
+   "舌尖后、高、不圆唇元音",
+   "舌面、前、高、圆唇元音",
+   "舌面、后、半高、圆唇元音"
+  ],
+  "answer": "舌尖前、高、不圆唇元音",
+  "explain": "-i[ɿ]: 舌尖前、高、不圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-099",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "单元音 -i[ʅ] 的正确描写是___。",
+  "options": [
+   "舌尖前、高、不圆唇元音",
+   "舌尖后、高、不圆唇元音",
+   "舌面、后、半高、不圆唇元音",
+   "舌面、后、半高、圆唇元音"
+  ],
+  "answer": "舌尖后、高、不圆唇元音",
+  "explain": "-i[ʅ]: 舌尖后、高、不圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-100",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "单元音 er 的正确描写是___。",
+  "options": [
+   "卷舌、央、中、不圆唇元音",
+   "舌尖后、高、不圆唇元音",
+   "舌面、前、高、圆唇元音",
+   "舌面、后、半高、圆唇元音"
+  ],
+  "answer": "卷舌、央、中、不圆唇元音",
+  "explain": "er: 卷舌、央、中、不圆唇元音.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-101",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "i [i]：舌面、前、高、不圆唇元音。",
+  "answer": "对",
+  "explain": "Đúng cả bốn đặc điểm.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-102",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "ü [y]：舌面、前、高、不圆唇元音。",
+  "answer": "错",
+  "explain": "改正：ü 是圆唇元音，与 i 的区别就在唇形。",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-103",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "o [o]：舌面、后、半低、圆唇元音。",
+  "answer": "错",
+  "explain": "改正：o 是半高元音。",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-104",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "e [ɤ]：舌面、后、半高、圆唇元音。",
+  "answer": "错",
+  "explain": "改正：e 是不圆唇元音，与 o 的区别在唇形。",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-105",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "ê [ɛ]：舌面、前、半低、不圆唇元音。",
+  "answer": "对",
+  "explain": "Khi đứng riêng chỉ có chữ “欸”.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-106",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "a [A]：舌面、前、低、不圆唇元音。",
+  "answer": "错",
+  "explain": "改正：单念的 a 是央元音。",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-107",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "-i [ʅ] 只出现在 z、c、s 后面。",
+  "answer": "错",
+  "explain": "改正：[ʅ] 出现在 zh、ch、sh、r 后面；[ɿ] 才出现在 z、c、s 后面。",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-108",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "er 用两个字母表示，所以是复元音。",
+  "answer": "错",
+  "explain": "改正：er 是单元音；r 只表示卷舌动作，不代表音素。",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-109",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "u [u]：舌面、前、高、圆唇元音。",
+  "answer": "错",
+  "explain": "改正：u 是后元音。",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-110",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "舌位越高，开口度越小；舌位越低，开口度越大。",
+  "answer": "对",
+  "explain": "Độ cao lưỡi và độ mở miệng ngược nhau.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-111",
+  "topic": "韵母结构和四呼",
+  "type": "table",
+  "question": "分析下列音节韵母的结构，并指出所属的四呼。没有的部分留空。",
+  "cols": [
+   "韵头",
+   "韵腹",
+   "韵尾",
+   {
+    "name": "四呼",
+    "options": [
+     "开口呼",
+     "齐齿呼",
+     "合口呼",
+     "撮口呼"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "label": "帅 shuài",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "a"
+     ],
+     [
+      "i"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "略 lüè",
+    "answers": [
+     [
+      "ü",
+      "v"
+     ],
+     [
+      "ê",
+      "e"
+     ],
+     [
+      ""
+     ],
+     [
+      "撮口呼"
+     ]
+    ]
+   },
+   {
+    "label": "修 xiū",
+    "answers": [
+     [
+      "i"
+     ],
+     [
+      "o"
+     ],
+     [
+      "u"
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   },
+   {
+    "label": "桂 guì",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "e"
+     ],
+     [
+      "i"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "顺 shùn",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "e"
+     ],
+     [
+      "n"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   }
+  ],
+  "explain": "略: 韵腹 là ê [ɛ]. 修: iu là viết tắt của iou, 韵腹 là o. 桂: ui là viết tắt của uei, 韵腹 là e. 顺: un là viết tắt của uen, 韵腹 là e.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-112",
+  "topic": "韵母结构和四呼",
+  "type": "table",
+  "question": "分析下列音节韵母的结构，并指出所属的四呼。没有的部分留空。",
+  "cols": [
+   "韵头",
+   "韵腹",
+   "韵尾",
+   {
+    "name": "四呼",
+    "options": [
+     "开口呼",
+     "齐齿呼",
+     "合口呼",
+     "撮口呼"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "label": "好 hǎo",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "a"
+     ],
+     [
+      "u"
+     ],
+     [
+      "开口呼"
+     ]
+    ]
+   },
+   {
+    "label": "优 yōu",
+    "answers": [
+     [
+      "i"
+     ],
+     [
+      "o"
+     ],
+     [
+      "u"
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   },
+   {
+    "label": "温 wēn",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "e"
+     ],
+     [
+      "n"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "越 yuè",
+    "answers": [
+     [
+      "ü",
+      "v"
+     ],
+     [
+      "ê",
+      "e"
+     ],
+     [
+      ""
+     ],
+     [
+      "撮口呼"
+     ]
+    ]
+   },
+   {
+    "label": "英 yīng",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "i"
+     ],
+     [
+      "ng"
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   }
+  ],
+  "explain": "好: 韵尾 viết o nhưng đọc là u. 优: iu là viết tắt của iou, 韵腹 là o. 温: un là viết tắt của uen, 韵腹 là e. 越: 韵腹 là ê [ɛ]. 英: y chỉ là chữ cách âm, 韵腹 là i.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-113",
+  "topic": "韵母结构和四呼",
+  "type": "table",
+  "question": "分析下列音节韵母的结构，并指出所属的四呼。没有的部分留空。",
+  "cols": [
+   "韵头",
+   "韵腹",
+   "韵尾",
+   {
+    "name": "四呼",
+    "options": [
+     "开口呼",
+     "齐齿呼",
+     "合口呼",
+     "撮口呼"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "label": "乌 wū",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "u"
+     ],
+     [
+      ""
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "鱼 yú",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "ü",
+      "v"
+     ],
+     [
+      ""
+     ],
+     [
+      "撮口呼"
+     ]
+    ]
+   },
+   {
+    "label": "知 zhī",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "-i",
+      "i",
+      "ɿ",
+      "ʅ"
+     ],
+     [
+      ""
+     ],
+     [
+      "开口呼"
+     ]
+    ]
+   },
+   {
+    "label": "强 qiáng",
+    "answers": [
+     [
+      "i"
+     ],
+     [
+      "a"
+     ],
+     [
+      "ng"
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   },
+   {
+    "label": "学 xué",
+    "answers": [
+     [
+      "ü",
+      "v"
+     ],
+     [
+      "ê",
+      "e"
+     ],
+     [
+      ""
+     ],
+     [
+      "撮口呼"
+     ]
+    ]
+   }
+  ],
+  "explain": "乌: w chỉ là chữ cách âm, 韵腹 là u. 鱼: y chỉ là chữ cách âm, 韵腹 là ü. 知: -i[ʅ] thuộc 开口呼. 学: 韵腹 là ê [ɛ].",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-114",
+  "topic": "韵母结构和四呼",
+  "type": "table",
+  "question": "分析下列音节韵母的结构，并指出所属的四呼。没有的部分留空。",
+  "cols": [
+   "韵头",
+   "韵腹",
+   "韵尾",
+   {
+    "name": "四呼",
+    "options": [
+     "开口呼",
+     "齐齿呼",
+     "合口呼",
+     "撮口呼"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "label": "外 wài",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "a"
+     ],
+     [
+      "i"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "论 lùn",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "e"
+     ],
+     [
+      "n"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "远 yuǎn",
+    "answers": [
+     [
+      "ü",
+      "v"
+     ],
+     [
+      "a"
+     ],
+     [
+      "n"
+     ],
+     [
+      "撮口呼"
+     ]
+    ]
+   },
+   {
+    "label": "退 tuì",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "e"
+     ],
+     [
+      "i"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "用 yòng",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "ü",
+      "v"
+     ],
+     [
+      "ng"
+     ],
+     [
+      "撮口呼"
+     ]
+    ]
+   }
+  ],
+  "explain": "论: un là viết tắt của uen, 韵腹 là e. 退: ui là viết tắt của uei, 韵腹 là e. 用: iong đọc là [yŋ]: 韵腹 ü, thuộc 撮口呼.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-115",
+  "topic": "韵母结构和四呼",
+  "type": "table",
+  "question": "分析下列音节韵母的结构，并指出所属的四呼。没有的部分留空。",
+  "cols": [
+   "韵头",
+   "韵腹",
+   "韵尾",
+   {
+    "name": "四呼",
+    "options": [
+     "开口呼",
+     "齐齿呼",
+     "合口呼",
+     "撮口呼"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "label": "功 gōng",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "u"
+     ],
+     [
+      "ng"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "铁 tiě",
+    "answers": [
+     [
+      "i"
+     ],
+     [
+      "ê",
+      "e"
+     ],
+     [
+      ""
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   },
+   {
+    "label": "良 liáng",
+    "answers": [
+     [
+      "i"
+     ],
+     [
+      "a"
+     ],
+     [
+      "ng"
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   },
+   {
+    "label": "雅 yǎ",
+    "answers": [
+     [
+      "i"
+     ],
+     [
+      "a"
+     ],
+     [
+      ""
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   },
+   {
+    "label": "黄 huáng",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "a"
+     ],
+     [
+      "ng"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   }
+  ],
+  "explain": "功: ong đọc là [uŋ]: 韵腹 u, thuộc 合口呼. 铁: 韵腹 là ê [ɛ].",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-116",
+  "topic": "韵母结构和四呼",
+  "type": "table",
+  "question": "分析下列音节韵母的结构，并指出所属的四呼。没有的部分留空。",
+  "cols": [
+   "韵头",
+   "韵腹",
+   "韵尾",
+   {
+    "name": "四呼",
+    "options": [
+     "开口呼",
+     "齐齿呼",
+     "合口呼",
+     "撮口呼"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "label": "流 liú",
+    "answers": [
+     [
+      "i"
+     ],
+     [
+      "o"
+     ],
+     [
+      "u"
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   },
+   {
+    "label": "更 gèng",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "e"
+     ],
+     [
+      "ng"
+     ],
+     [
+      "开口呼"
+     ]
+    ]
+   },
+   {
+    "label": "楼 lóu",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "o"
+     ],
+     [
+      "u"
+     ],
+     [
+      "开口呼"
+     ]
+    ]
+   },
+   {
+    "label": "云 yún",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "ü",
+      "v"
+     ],
+     [
+      "n"
+     ],
+     [
+      "撮口呼"
+     ]
+    ]
+   },
+   {
+    "label": "条 tiáo",
+    "answers": [
+     [
+      "i"
+     ],
+     [
+      "a"
+     ],
+     [
+      "u"
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   }
+  ],
+  "explain": "流: iu là viết tắt của iou, 韵腹 là o. 云: Không có 韵头, 韵腹 là ü. 条: 韵尾 viết o nhưng đọc là u.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-117",
+  "topic": "韵母结构和四呼",
+  "type": "table",
+  "question": "分析下列音节韵母的结构，并指出所属的四呼。没有的部分留空。",
+  "cols": [
+   "韵头",
+   "韵腹",
+   "韵尾",
+   {
+    "name": "四呼",
+    "options": [
+     "开口呼",
+     "齐齿呼",
+     "合口呼",
+     "撮口呼"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "label": "我 wǒ",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "o"
+     ],
+     [
+      ""
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "字 zì",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "-i",
+      "i",
+      "ɿ",
+      "ʅ"
+     ],
+     [
+      ""
+     ],
+     [
+      "开口呼"
+     ]
+    ]
+   },
+   {
+    "label": "军 jūn",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "ü",
+      "v"
+     ],
+     [
+      "n"
+     ],
+     [
+      "撮口呼"
+     ]
+    ]
+   },
+   {
+    "label": "花 huā",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "a"
+     ],
+     [
+      ""
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "水 shuǐ",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "e"
+     ],
+     [
+      "i"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   }
+  ],
+  "explain": "字: -i[ɿ] thuộc 开口呼. 军: Không có 韵头, 韵腹 là ü. 水: ui là viết tắt của uei, 韵腹 là e.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-118",
+  "topic": "韵母结构和四呼",
+  "type": "table",
+  "question": "分析下列音节韵母的结构，并指出所属的四呼。没有的部分留空。",
+  "cols": [
+   "韵头",
+   "韵腹",
+   "韵尾",
+   {
+    "name": "四呼",
+    "options": [
+     "开口呼",
+     "齐齿呼",
+     "合口呼",
+     "撮口呼"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "label": "穷 qióng",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "ü",
+      "v"
+     ],
+     [
+      "ng"
+     ],
+     [
+      "撮口呼"
+     ]
+    ]
+   },
+   {
+    "label": "点 diǎn",
+    "answers": [
+     [
+      "i"
+     ],
+     [
+      "a"
+     ],
+     [
+      "n"
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   },
+   {
+    "label": "翁 wēng",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "e"
+     ],
+     [
+      "ng"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "雪 xuě",
+    "answers": [
+     [
+      "ü",
+      "v"
+     ],
+     [
+      "ê",
+      "e"
+     ],
+     [
+      ""
+     ],
+     [
+      "撮口呼"
+     ]
+    ]
+   },
+   {
+    "label": "飞 fēi",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "e"
+     ],
+     [
+      "i"
+     ],
+     [
+      "开口呼"
+     ]
+    ]
+   }
+  ],
+  "explain": "穷: iong đọc là [yŋ]: 韵腹 ü, thuộc 撮口呼. 雪: 韵腹 là ê [ɛ].",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-119",
+  "topic": "韵母结构和四呼",
+  "type": "table",
+  "question": "分析下列音节韵母的结构，并指出所属的四呼。没有的部分留空。",
+  "cols": [
+   "韵头",
+   "韵腹",
+   "韵尾",
+   {
+    "name": "四呼",
+    "options": [
+     "开口呼",
+     "齐齿呼",
+     "合口呼",
+     "撮口呼"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "label": "儿 ér",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "er"
+     ],
+     [
+      ""
+     ],
+     [
+      "开口呼"
+     ]
+    ]
+   },
+   {
+    "label": "心 xīn",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "i"
+     ],
+     [
+      "n"
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   },
+   {
+    "label": "宽 kuān",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "a"
+     ],
+     [
+      "n"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "家 jiā",
+    "answers": [
+     [
+      "i"
+     ],
+     [
+      "a"
+     ],
+     [
+      ""
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   },
+   {
+    "label": "村 cūn",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "e"
+     ],
+     [
+      "n"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   }
+  ],
+  "explain": "儿: er là nguyên âm đơn, không có 韵尾. 村: un là viết tắt của uen, 韵腹 là e.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-120",
+  "topic": "韵母结构和四呼",
+  "type": "table",
+  "question": "分析下列音节韵母的结构，并指出所属的四呼。没有的部分留空。",
+  "cols": [
+   "韵头",
+   "韵腹",
+   "韵尾",
+   {
+    "name": "四呼",
+    "options": [
+     "开口呼",
+     "齐齿呼",
+     "合口呼",
+     "撮口呼"
+    ]
+   }
+  ],
+  "rows": [
+   {
+    "label": "全 quán",
+    "answers": [
+     [
+      "ü",
+      "v"
+     ],
+     [
+      "a"
+     ],
+     [
+      "n"
+     ],
+     [
+      "撮口呼"
+     ]
+    ]
+   },
+   {
+    "label": "秋 qiū",
+    "answers": [
+     [
+      "i"
+     ],
+     [
+      "o"
+     ],
+     [
+      "u"
+     ],
+     [
+      "齐齿呼"
+     ]
+    ]
+   },
+   {
+    "label": "龙 lóng",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "u"
+     ],
+     [
+      "ng"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   },
+   {
+    "label": "二 èr",
+    "answers": [
+     [
+      ""
+     ],
+     [
+      "er"
+     ],
+     [
+      ""
+     ],
+     [
+      "开口呼"
+     ]
+    ]
+   },
+   {
+    "label": "追 zhuī",
+    "answers": [
+     [
+      "u"
+     ],
+     [
+      "e"
+     ],
+     [
+      "i"
+     ],
+     [
+      "合口呼"
+     ]
+    ]
+   }
+  ],
+  "explain": "秋: iu là viết tắt của iou, 韵腹 là o. 龙: ong đọc là [uŋ]: 韵腹 u, thuộc 合口呼. 二: er là nguyên âm đơn, không có 韵尾. 追: ui là viết tắt của uei, 韵腹 là e.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-121",
+  "topic": "韵母结构和四呼",
+  "type": "classify",
+  "question": "按四呼给韵母归类（注意实际读音）。",
+  "options": [
+   "开口呼",
+   "齐齿呼",
+   "合口呼",
+   "撮口呼"
+  ],
+  "items": [
+   {
+    "text": "a",
+    "answer": "开口呼"
+   },
+   {
+    "text": "i",
+    "answer": "齐齿呼"
+   },
+   {
+    "text": "u",
+    "answer": "合口呼"
+   },
+   {
+    "text": "ong",
+    "answer": "合口呼"
+   },
+   {
+    "text": "iong",
+    "answer": "撮口呼"
+   },
+   {
+    "text": "ing",
+    "answer": "齐齿呼"
+   },
+   {
+    "text": "ün",
+    "answer": "撮口呼"
+   },
+   {
+    "text": "er",
+    "answer": "开口呼"
+   }
+  ],
+  "explain": "Hai chỗ hay sai: ong là 合口呼, iong là 撮口呼. -i[ɿ], -i[ʅ], er đều là 开口呼.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-122",
+  "topic": "韵母结构和四呼",
+  "type": "classify",
+  "question": "按四呼给韵母归类（注意实际读音）。",
+  "options": [
+   "开口呼",
+   "齐齿呼",
+   "合口呼",
+   "撮口呼"
+  ],
+  "items": [
+   {
+    "text": "-i[ɿ]",
+    "answer": "开口呼"
+   },
+   {
+    "text": "ian",
+    "answer": "齐齿呼"
+   },
+   {
+    "text": "uen",
+    "answer": "合口呼"
+   },
+   {
+    "text": "ü",
+    "answer": "撮口呼"
+   },
+   {
+    "text": "ou",
+    "answer": "开口呼"
+   },
+   {
+    "text": "üe",
+    "answer": "撮口呼"
+   },
+   {
+    "text": "ueng",
+    "answer": "合口呼"
+   },
+   {
+    "text": "ie",
+    "answer": "齐齿呼"
+   }
+  ],
+  "explain": "Hai chỗ hay sai: ong là 合口呼, iong là 撮口呼. -i[ɿ], -i[ʅ], er đều là 开口呼.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-123",
+  "topic": "韵母结构和四呼",
+  "type": "classify",
+  "question": "按四呼给韵母归类（注意实际读音）。",
+  "options": [
+   "开口呼",
+   "齐齿呼",
+   "合口呼",
+   "撮口呼"
+  ],
+  "items": [
+   {
+    "text": "ong",
+    "answer": "合口呼"
+   },
+   {
+    "text": "iao",
+    "answer": "齐齿呼"
+   },
+   {
+    "text": "üan",
+    "answer": "撮口呼"
+   },
+   {
+    "text": "ei",
+    "answer": "开口呼"
+   },
+   {
+    "text": "in",
+    "answer": "齐齿呼"
+   },
+   {
+    "text": "ua",
+    "answer": "合口呼"
+   },
+   {
+    "text": "iong",
+    "answer": "撮口呼"
+   },
+   {
+    "text": "en",
+    "answer": "开口呼"
+   }
+  ],
+  "explain": "Hai chỗ hay sai: ong là 合口呼, iong là 撮口呼. -i[ɿ], -i[ʅ], er đều là 开口呼.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-124",
+  "topic": "韵母结构和四呼",
+  "type": "classify",
+  "question": "按四呼给韵母归类（注意实际读音）。",
+  "options": [
+   "开口呼",
+   "齐齿呼",
+   "合口呼",
+   "撮口呼"
+  ],
+  "items": [
+   {
+    "text": "-i[ʅ]",
+    "answer": "开口呼"
+   },
+   {
+    "text": "uei",
+    "answer": "合口呼"
+   },
+   {
+    "text": "ün",
+    "answer": "撮口呼"
+   },
+   {
+    "text": "iang",
+    "answer": "齐齿呼"
+   },
+   {
+    "text": "uo",
+    "answer": "合口呼"
+   },
+   {
+    "text": "ang",
+    "answer": "开口呼"
+   },
+   {
+    "text": "ing",
+    "answer": "齐齿呼"
+   },
+   {
+    "text": "ong",
+    "answer": "合口呼"
+   }
+  ],
+  "explain": "Hai chỗ hay sai: ong là 合口呼, iong là 撮口呼. -i[ɿ], -i[ʅ], er đều là 开口呼.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-125",
+  "topic": "韵母和元音",
+  "type": "classify",
+  "question": "把复元音韵母归类。",
+  "options": [
+   "前响复元音",
+   "后响复元音",
+   "中响复元音"
+  ],
+  "items": [
+   {
+    "text": "ai",
+    "answer": "前响复元音"
+   },
+   {
+    "text": "ia",
+    "answer": "后响复元音"
+   },
+   {
+    "text": "uo",
+    "answer": "后响复元音"
+   },
+   {
+    "text": "iou",
+    "answer": "中响复元音"
+   },
+   {
+    "text": "ao",
+    "answer": "前响复元音"
+   },
+   {
+    "text": "üe",
+    "answer": "后响复元音"
+   },
+   {
+    "text": "uai",
+    "answer": "中响复元音"
+   },
+   {
+    "text": "ei",
+    "answer": "前响复元音"
+   }
+  ],
+  "explain": "前响 ai ei ao ou; 后响 ia ie ua uo üe; 中响 iao iou uai uei.",
+  "source": "Trang 69"
+ },
+ {
+  "id": "na-126",
+  "topic": "韵母和元音",
+  "type": "classify",
+  "question": "把复元音韵母归类。",
+  "options": [
+   "前响复元音",
+   "后响复元音",
+   "中响复元音"
+  ],
+  "items": [
+   {
+    "text": "ie",
+    "answer": "后响复元音"
+   },
+   {
+    "text": "uei",
+    "answer": "中响复元音"
+   },
+   {
+    "text": "ou",
+    "answer": "前响复元音"
+   },
+   {
+    "text": "ua",
+    "answer": "后响复元音"
+   },
+   {
+    "text": "iao",
+    "answer": "中响复元音"
+   },
+   {
+    "text": "ei",
+    "answer": "前响复元音"
+   }
+  ],
+  "explain": "Âm nào vang nhất nằm ở đầu, cuối hay giữa.",
+  "source": "Trang 69"
+ },
+ {
+  "id": "na-127",
+  "topic": "韵母和元音",
+  "type": "classify",
+  "question": "按结构给韵母归类。",
+  "options": [
+   "单元音韵母",
+   "复元音韵母",
+   "带鼻音韵母"
+  ],
+  "items": [
+   {
+    "text": "er",
+    "answer": "单元音韵母"
+   },
+   {
+    "text": "uo",
+    "answer": "复元音韵母"
+   },
+   {
+    "text": "in",
+    "answer": "带鼻音韵母"
+   },
+   {
+    "text": "ê",
+    "answer": "单元音韵母"
+   },
+   {
+    "text": "iong",
+    "answer": "带鼻音韵母"
+   },
+   {
+    "text": "uei",
+    "answer": "复元音韵母"
+   },
+   {
+    "text": "-i[ɿ]",
+    "answer": "单元音韵母"
+   }
+  ],
+  "explain": "10 单元音 + 13 复元音 + 16 带鼻音 = 39.",
+  "source": "Trang 72"
+ },
+ {
+  "id": "na-128",
+  "topic": "韵母结构和四呼",
+  "type": "classify",
+  "question": "按韵尾给韵母归类。",
+  "options": [
+   "无韵尾",
+   "元音韵尾",
+   "鼻音韵尾"
+  ],
+  "items": [
+   {
+    "text": "ia",
+    "answer": "无韵尾"
+   },
+   {
+    "text": "ao",
+    "answer": "元音韵尾"
+   },
+   {
+    "text": "ün",
+    "answer": "鼻音韵尾"
+   },
+   {
+    "text": "er",
+    "answer": "无韵尾"
+   },
+   {
+    "text": "uei",
+    "answer": "元音韵尾"
+   },
+   {
+    "text": "üe",
+    "answer": "无韵尾"
+   },
+   {
+    "text": "ueng",
+    "answer": "鼻音韵尾"
+   }
+  ],
+  "explain": "无韵尾 15, 元音韵尾 8, 鼻音韵尾 16.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-129",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“流 liú”的韵腹是___。",
+  "options": [
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "answer": "o",
+  "explain": "Vận mẫu thực tế là iou. iu là viết tắt của iou, 韵腹 là o.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-130",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“归 guī”的韵腹是___。",
+  "options": [
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "answer": "e",
+  "explain": "Vận mẫu thực tế là uei. ui là viết tắt của uei, 韵腹 là e.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-131",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“春 chūn”的韵腹是___。",
+  "options": [
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "answer": "e",
+  "explain": "Vận mẫu thực tế là uen. un là viết tắt của uen, 韵腹 là e.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-132",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“学 xué”的韵腹是___。",
+  "options": [
+   "i",
+   "o",
+   "u",
+   "ê"
+  ],
+  "answer": "ê",
+  "explain": "Vận mẫu thực tế là üe. 韵腹 là ê [ɛ].",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-133",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“星 xīng”的韵腹是___。",
+  "options": [
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "answer": "i",
+  "explain": "Vận mẫu thực tế là ing. y chỉ là chữ cách âm, 韵腹 là i.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-134",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“共 gòng”的韵腹是___。",
+  "options": [
+   "e",
+   "i",
+   "o",
+   "u"
+  ],
+  "answer": "u",
+  "explain": "Vận mẫu thực tế là ong. ong đọc là [uŋ]: 韵腹 u, thuộc 合口呼.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-135",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“熊 xióng”的韵腹是___。",
+  "options": [
+   "i",
+   "o",
+   "u",
+   "ü"
+  ],
+  "answer": "ü",
+  "explain": "Vận mẫu thực tế là iong. iong đọc là [yŋ]: 韵腹 ü, thuộc 撮口呼.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-136",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“飘 piāo”的韵腹是___。",
+  "options": [
+   "a",
+   "i",
+   "o",
+   "u"
+  ],
+  "answer": "a",
+  "explain": "Vận mẫu thực tế là iao. 韵尾 viết o nhưng đọc là u.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-137",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“高 gāo”的韵尾是___。",
+  "options": [
+   "i",
+   "n",
+   "o",
+   "u"
+  ],
+  "answer": "u",
+  "explain": "ao: 韵尾 viết o nhưng đọc là u. 韵尾 là u.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-138",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“桥 qiáo”的韵尾是___。",
+  "options": [
+   "i",
+   "n",
+   "o",
+   "u"
+  ],
+  "answer": "u",
+  "explain": "iao: 韵尾 viết o nhưng đọc là u. 韵尾 là u.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-139",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“旧 jiù”的韵尾是___。",
+  "options": [
+   "i",
+   "n",
+   "o",
+   "u"
+  ],
+  "answer": "u",
+  "explain": "iou: iu là viết tắt của iou, 韵腹 là o. 韵尾 là u.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-140",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“会 huì”的韵尾是___。",
+  "options": [
+   "i",
+   "n",
+   "o",
+   "u"
+  ],
+  "answer": "i",
+  "explain": "uei: ui là viết tắt của uei, 韵腹 là e. 韵尾 là i.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-141",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“用 yòng”的韵母属于___。",
+  "options": [
+   "合口呼",
+   "开口呼",
+   "撮口呼",
+   "齐齿呼"
+  ],
+  "answer": "撮口呼",
+  "explain": "Vận mẫu iong. iong đọc là [yŋ]: 韵腹 ü, thuộc 撮口呼.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-142",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“东 dōng”的韵母属于___。",
+  "options": [
+   "合口呼",
+   "开口呼",
+   "撮口呼",
+   "齐齿呼"
+  ],
+  "answer": "合口呼",
+  "explain": "Vận mẫu ong. ong đọc là [uŋ]: 韵腹 u, thuộc 合口呼.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-143",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“诗 shī”的韵母属于___。",
+  "options": [
+   "合口呼",
+   "开口呼",
+   "撮口呼",
+   "齐齿呼"
+  ],
+  "answer": "开口呼",
+  "explain": "Vận mẫu -i[ʅ]. -i[ʅ] thuộc 开口呼.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-144",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“耳 ěr”的韵母属于___。",
+  "options": [
+   "合口呼",
+   "开口呼",
+   "撮口呼",
+   "齐齿呼"
+  ],
+  "answer": "开口呼",
+  "explain": "Vận mẫu er. er là nguyên âm đơn, không có 韵尾.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-145",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“居 jū”的韵母属于___。",
+  "options": [
+   "合口呼",
+   "开口呼",
+   "撮口呼",
+   "齐齿呼"
+  ],
+  "answer": "撮口呼",
+  "explain": "Vận mẫu ü. y chỉ là chữ cách âm, 韵腹 là ü.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-146",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“文 wén”的韵母属于___。",
+  "options": [
+   "合口呼",
+   "开口呼",
+   "撮口呼",
+   "齐齿呼"
+  ],
+  "answer": "合口呼",
+  "explain": "Vận mẫu uen. un là viết tắt của uen, 韵腹 là e.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-147",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“元 yuán”的韵母属于___。",
+  "options": [
+   "合口呼",
+   "开口呼",
+   "撮口呼",
+   "齐齿呼"
+  ],
+  "answer": "撮口呼",
+  "explain": "Vận mẫu üan. ",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-148",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“四 sì”的韵母属于___。",
+  "options": [
+   "合口呼",
+   "开口呼",
+   "撮口呼",
+   "齐齿呼"
+  ],
+  "answer": "开口呼",
+  "explain": "Vận mẫu -i[ɿ]. -i[ɿ] thuộc 开口呼.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-149",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“有 yǒu”的韵母属于___。",
+  "options": [
+   "合口呼",
+   "开口呼",
+   "撮口呼",
+   "齐齿呼"
+  ],
+  "answer": "齐齿呼",
+  "explain": "Vận mẫu iou. iu là viết tắt của iou, 韵腹 là o.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-150",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "“去 qù”的韵母属于___。",
+  "options": [
+   "合口呼",
+   "开口呼",
+   "撮口呼",
+   "齐齿呼"
+  ],
+  "answer": "撮口呼",
+  "explain": "Vận mẫu ü. y chỉ là chữ cách âm, 韵腹 là ü.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-151",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“床 chuáng”有几个音素？",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": "4",
+  "explain": "Phân tích theo âm đọc thực tế: ch-u-a-ng. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-152",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“爱 ài”有几个音素？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "2",
+  "explain": "Phân tích theo âm đọc thực tế: a-i. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-153",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“鹅 é”有几个音素？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "1",
+  "explain": "Phân tích theo âm đọc thực tế: e. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-154",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“水 shuǐ”有几个音素？",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": "4",
+  "explain": "Phân tích theo âm đọc thực tế: sh-u-e-i. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-155",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“牛 niú”有几个音素？",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": "4",
+  "explain": "Phân tích theo âm đọc thực tế: n-i-o-u. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-156",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“儿 ér”有几个音素？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "1",
+  "explain": "Phân tích theo âm đọc thực tế: er. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-157",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“知 zhī”有几个音素？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "2",
+  "explain": "Phân tích theo âm đọc thực tế: zh--i. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-158",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“村 cūn”有几个音素？",
+  "options": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answer": "4",
+  "explain": "Phân tích theo âm đọc thực tế: c-u-e-n. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-159",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“月 yuè”有几个音素？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "2",
+  "explain": "Phân tích theo âm đọc thực tế: ü-ê. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-160",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“上海 Shànghǎi”有几个音素？",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": "6",
+  "explain": "Phân tích theo âm đọc thực tế: sh-a-ng + h-a-i. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-161",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“英雄 yīngxióng”有几个音素？",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": "5",
+  "explain": "Phân tích theo âm đọc thực tế: i-ng + x-ü-ng. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-162",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“河内 Hénèi”有几个音素？",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": "5",
+  "explain": "Phân tích theo âm đọc thực tế: h-e + n-e-i. zh ch sh ng er mỗi cái là một âm tố.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-163",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "语音的本质属性是物理属性。",
+  "answer": "错",
+  "explain": "改正：语音的本质属性是社会属性。",
+  "source": "Trang 35"
+ },
+ {
+  "id": "na-164",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "汉语的声调主要是由音高构成的。",
+  "answer": "对",
+  "explain": "Độ cao thấp thay đổi tạo thành thanh điệu.",
+  "source": "Trang 37"
+ },
+ {
+  "id": "na-165",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "音色的不同取决于发音体、发音方法和共鸣器形状三个方面。",
+  "answer": "对",
+  "explain": "Chỉ cần một trong ba khác nhau là âm sắc khác.",
+  "source": "Trang 37"
+ },
+ {
+  "id": "na-166",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "音高取决于发音体振动幅度的大小。",
+  "answer": "错",
+  "explain": "改正：音高取决于振动的快慢（频率）；振幅决定的是音强。",
+  "source": "Trang 36"
+ },
+ {
+  "id": "na-167",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "音强取决于发音体振动时间的长短。",
+  "answer": "错",
+  "explain": "改正：音强取决于振幅的大小；振动时间长短决定音长。",
+  "source": "Trang 36"
+ },
+ {
+  "id": "na-168",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "成年男人的声带一般比女人的短而薄，所以声音低。",
+  "answer": "错",
+  "explain": "改正：男人的声带长而厚，所以声音低。",
+  "source": "Trang 36"
+ },
+ {
+  "id": "na-169",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "在任何语言中，音色都是区别意义最重要的要素。",
+  "answer": "对",
+  "explain": "Các yếu tố khác có vai trò khác nhau tùy ngôn ngữ.",
+  "source": "Trang 37"
+ },
+ {
+  "id": "na-170",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "咳嗽声也是人类发音器官发出的，所以也是语音。",
+  "answer": "错",
+  "explain": "改正：语音必须表达一定的意义，咳嗽声不是语音。",
+  "source": "Trang 35"
+ },
+ {
+  "id": "na-171",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "用什么声音表示什么意义，是社会约定俗成的。",
+  "answer": "对",
+  "explain": "Đây là biểu hiện của thuộc tính xã hội.",
+  "source": "Trang 39"
+ },
+ {
+  "id": "na-172",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "元音 a 和 i 的音色不同，主要因为发音体不同。",
+  "answer": "错",
+  "explain": "改正：主要因为发音时共鸣器（口腔）的形状不同。",
+  "source": "Trang 37"
+ },
+ {
+  "id": "na-173",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "软腭和小舌上升时，发出的是鼻音。",
+  "answer": "错",
+  "explain": "改正：软腭上升，鼻腔闭塞，发出口音；软腭下垂才发出鼻音。",
+  "source": "Trang 38"
+ },
+ {
+  "id": "na-174",
+  "topic": "语音的性质",
+  "type": "tf",
+  "question": "周期性出现重复波形的音波叫乐音。",
+  "answer": "对",
+  "explain": "Không có chu kỳ thì là 噪音.",
+  "source": "Trang 35"
+ },
+ {
+  "id": "na-175",
+  "topic": "语音单位",
+  "type": "tf",
+  "question": "音素是从社会属性的角度划分出来的最小语音单位。",
+  "answer": "错",
+  "explain": "改正：音素是从音色的角度划分的；从社会属性划分出来的是音位。",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-176",
+  "topic": "语音单位",
+  "type": "tf",
+  "question": "音位是从社会属性（辨义功能）的角度划分出来的最小语音单位。",
+  "answer": "对",
+  "explain": "Âm vị phân biệt nghĩa.",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-177",
+  "topic": "语音单位",
+  "type": "tf",
+  "question": "zh 用两个字母表示，所以是两个音素。",
+  "answer": "错",
+  "explain": "改正：zh 是一个音素。",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-178",
+  "topic": "语音单位",
+  "type": "tf",
+  "question": "声母就是辅音，两个概念完全一样。",
+  "answer": "错",
+  "explain": "改正：声母由辅音充当，但有的辅音不作声母，如 ng；另外还有零声母。",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-179",
+  "topic": "语音单位",
+  "type": "tf",
+  "question": "韵母都是由元音构成的。",
+  "answer": "错",
+  "explain": "改正：韵母由元音或元音加鼻辅音构成，如 an、eng。",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-180",
+  "topic": "语音单位",
+  "type": "tf",
+  "question": "辅音 n 既可以作声母，也可以作韵尾。",
+  "answer": "对",
+  "explain": "Ví dụ 南 nán có hai n với vai trò khác nhau.",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-181",
+  "topic": "语音单位",
+  "type": "tf",
+  "question": "发辅音时气流较弱，发元音时气流较强。",
+  "answer": "错",
+  "explain": "改正：发辅音时气流较强，发元音时气流较弱。",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-182",
+  "topic": "语音单位",
+  "type": "tf",
+  "question": "发元音时，气流通过咽头、口腔不受阻碍。",
+  "answer": "对",
+  "explain": "Đây là khác biệt chính giữa nguyên âm và phụ âm.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-183",
+  "topic": "语音单位",
+  "type": "tf",
+  "question": "“西安”和“鲜”的音节数相同。",
+  "answer": "错",
+  "explain": "改正：“西安”是两个音节，“鲜”是一个音节。",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-184",
+  "topic": "语音单位",
+  "type": "tf",
+  "question": "在汉语里，一个汉字永远代表一个音节。",
+  "answer": "错",
+  "explain": "改正：儿化音节例外，如“花儿”两个字一个音节。",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-185",
+  "topic": "语音单位",
+  "type": "tf",
+  "question": "音节是听话时自然感到的最小的语音单位。",
+  "answer": "对",
+  "explain": "Mỗi lần cơ căng lên rồi chùng xuống là một âm tiết.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-186",
+  "topic": "记音和拼音方案",
+  "type": "tf",
+  "question": "反切上字与被注字的韵母和声调相同。",
+  "answer": "错",
+  "explain": "改正：反切上字取声母；下字取韵母和声调。",
+  "source": "Trang 42"
+ },
+ {
+  "id": "na-187",
+  "topic": "记音和拼音方案",
+  "type": "tf",
+  "question": "反切下字与被注字的声母相同。",
+  "answer": "错",
+  "explain": "改正：反切下字与被注字的韵母和声调相同。",
+  "source": "Trang 42"
+ },
+ {
+  "id": "na-188",
+  "topic": "记音和拼音方案",
+  "type": "tf",
+  "question": "《汉语拼音方案》是 1958 年正式批准公布推行的。",
+  "answer": "对",
+  "explain": "Được Quốc hội khóa I phê chuẩn tháng 2 năm 1958.",
+  "source": "Trang 42"
+ },
+ {
+  "id": "na-189",
+  "topic": "记音和拼音方案",
+  "type": "tf",
+  "question": "国际音标的原则是一个符号一个音素，一个音素一个符号。",
+  "answer": "对",
+  "explain": "Nên rất tiện để ghi âm chính xác.",
+  "source": "Trang 43"
+ },
+ {
+  "id": "na-190",
+  "topic": "记音和拼音方案",
+  "type": "tf",
+  "question": "“知、吃、诗、日”的韵母就是 i [i]。",
+  "answer": "错",
+  "explain": "改正：它们的韵母是 -i[ʅ]，只是用字母 i 表示。",
+  "source": "Trang 45"
+ },
+ {
+  "id": "na-191",
+  "topic": "记音和拼音方案",
+  "type": "tf",
+  "question": "iou 前面加声母时写成 iu，但实际读音中 o 仍然存在。",
+  "answer": "对",
+  "explain": "Viết tắt chứ âm không mất.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "na-192",
+  "topic": "记音和拼音方案",
+  "type": "tf",
+  "question": "y 和 w 是普通话的两个声母。",
+  "answer": "错",
+  "explain": "改正：y、w 是隔音字母，不是声母。",
+  "source": "Trang 98"
+ },
+ {
+  "id": "na-193",
+  "topic": "声母和辅音",
+  "type": "tf",
+  "question": "普通话有 21 个辅音，都能作声母。",
+  "answer": "错",
+  "explain": "改正：普通话有 22 个辅音，其中 21 个能作声母，ng 只作韵尾。",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-194",
+  "topic": "声母和辅音",
+  "type": "tf",
+  "question": "普通话声母共 22 个，包括零声母。",
+  "answer": "对",
+  "explain": "21 phụ âm + 1 thanh mẫu zero.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-195",
+  "topic": "声母和辅音",
+  "type": "tf",
+  "question": "普通话的浊辅音声母有五个。",
+  "answer": "错",
+  "explain": "改正：浊辅音有 m、n、l、r、ng 五个，但 ng 不作声母，所以浊声母是四个。",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-196",
+  "topic": "声母和辅音",
+  "type": "tf",
+  "question": "塞擦音是两个辅音的复合。",
+  "answer": "错",
+  "explain": "改正：塞擦音是一个辅音：先破裂，后摩擦，结合成一个音。",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-197",
+  "topic": "声母和辅音",
+  "type": "tf",
+  "question": "零声母音节“王”的开头可能带有半元音 [w]。",
+  "answer": "对",
+  "explain": "Âm tiết bắt đầu bằng u khi không có thanh mẫu.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-198",
+  "topic": "声母和辅音",
+  "type": "tf",
+  "question": "擦音也有送气和不送气的区别。",
+  "answer": "错",
+  "explain": "改正：只有塞音和塞擦音分送气、不送气。",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-199",
+  "topic": "声母和辅音",
+  "type": "tf",
+  "question": "发鼻音时软腭下降，气流从鼻腔通过。",
+  "answer": "对",
+  "explain": "m, n, ng.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-200",
+  "topic": "声母和辅音",
+  "type": "tf",
+  "question": "z、c、s 又叫翘舌音，zh、ch、sh、r 又叫平舌音。",
+  "answer": "错",
+  "explain": "改正：z、c、s 是平舌音，zh、ch、sh、r 是翘舌音。",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-201",
+  "topic": "声母和辅音",
+  "type": "tf",
+  "question": "f 是双唇音。",
+  "answer": "错",
+  "explain": "改正：f 是唇齿音，由上齿和下唇接近形成阻碍。",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-202",
+  "topic": "声母和辅音",
+  "type": "tf",
+  "question": "b、d、g 在普通话里都是清音。",
+  "answer": "对",
+  "explain": "Khác với b d g đục của tiếng Anh, tiếng Việt.",
+  "source": "Trang 52"
+ },
+ {
+  "id": "na-203",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "普通话有 39 个韵母。",
+  "answer": "对",
+  "explain": "10 单元音 + 13 复元音 + 16 带鼻音.",
+  "source": "Trang 70"
+ },
+ {
+  "id": "na-204",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "复元音就是两三个元音简单相加，中间有明显的界限。",
+  "answer": "错",
+  "explain": "改正：复元音的舌位、唇形是逐渐变动的，中间没有明显界限。",
+  "source": "Trang 69"
+ },
+ {
+  "id": "na-205",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "iao、iou 是后响复元音。",
+  "answer": "错",
+  "explain": "改正：iao、iou、uai、uei 是中响复元音。",
+  "source": "Trang 70"
+ },
+ {
+  "id": "na-206",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "ng 作韵尾时，除阻阶段不发音。",
+  "answer": "对",
+  "explain": "Gọi là 唯闭音.",
+  "source": "Trang 72"
+ },
+ {
+  "id": "na-207",
+  "topic": "韵母和元音",
+  "type": "tf",
+  "question": "ian 中的 a 读得和单念的 a 完全一样。",
+  "answer": "错",
+  "explain": "改正：ian 中的 a 实际读 [ɛ]。",
+  "source": "Trang 72"
+ },
+ {
+  "id": "na-208",
+  "topic": "韵母结构和四呼",
+  "type": "tf",
+  "question": "ong 属于开口呼，iong 属于齐齿呼。",
+  "answer": "错",
+  "explain": "改正：按实际读音，ong 属于合口呼，iong 属于撮口呼。",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-209",
+  "topic": "韵母结构和四呼",
+  "type": "tf",
+  "question": "“知”的韵母用 i 表示，所以属于齐齿呼。",
+  "answer": "错",
+  "explain": "改正：“知”的韵母是 -i[ʅ]，属于开口呼。",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-210",
+  "topic": "韵母结构和四呼",
+  "type": "tf",
+  "question": "能作韵头的只有高元音 i、u、ü。",
+  "answer": "对",
+  "explain": "Còn gọi là 介音.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-211",
+  "topic": "韵母结构和四呼",
+  "type": "tf",
+  "question": "韵尾只能由鼻辅音充当。",
+  "answer": "错",
+  "explain": "改正：韵尾有 i、u、n、ng 四个。",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-212",
+  "topic": "韵母结构和四呼",
+  "type": "tf",
+  "question": "ao 的韵尾是 o。",
+  "answer": "错",
+  "explain": "改正：ao 的韵尾实际是 u，写成 o 是为了字形清晰。",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-213",
+  "topic": "韵母结构和四呼",
+  "type": "tf",
+  "question": "韵腹是韵母中不可缺少的部分。",
+  "answer": "对",
+  "explain": "Mọi âm tiết đều phải có 韵腹.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-214",
+  "topic": "韵母结构和四呼",
+  "type": "tf",
+  "question": "“五” wǔ 的韵头是 w。",
+  "answer": "错",
+  "explain": "改正：w 是隔音字母；“五”只有韵腹 u，没有韵头。",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-215",
+  "topic": "押韵",
+  "type": "tf",
+  "question": "押韵的字韵头、韵腹、韵尾都必须相同。",
+  "answer": "错",
+  "explain": "改正：只要求韵腹和韵尾相同（或相近），韵头可以不同。",
+  "source": "Trang 74"
+ },
+ {
+  "id": "na-216",
+  "topic": "押韵",
+  "type": "tf",
+  "question": "“光、香、床”可以押韵。",
+  "answer": "对",
+  "explain": "uang, iang, uang: 韵腹 a, 韵尾 ng giống nhau.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "na-217",
+  "topic": "押韵",
+  "type": "tf",
+  "question": "“家、哥、姑”可以押韵。",
+  "answer": "错",
+  "explain": "改正：韵腹分别是 a、e、u，不相同，不能押韵。",
+  "source": "Trang 74"
+ },
+ {
+  "id": "na-218",
+  "topic": "声调",
+  "type": "tf",
+  "question": "声调的音高是相对音高，不是绝对音高。",
+  "answer": "对",
+  "explain": "Mỗi người cao thấp khác nhau nhưng mức độ lên xuống tương đương.",
+  "source": "Trang 84"
+ },
+ {
+  "id": "na-219",
+  "topic": "声调",
+  "type": "tf",
+  "question": "普通话上声的调值是 35。",
+  "answer": "错",
+  "explain": "改正：上声的调值是 214；35 是阳平。",
+  "source": "Trang 85"
+ },
+ {
+  "id": "na-220",
+  "topic": "声调",
+  "type": "tf",
+  "question": "调值相同的字，在不同方言里一定属于同一调类。",
+  "answer": "错",
+  "explain": "改正：不同方言中，调值相同不一定同调类。",
+  "source": "Trang 85"
+ },
+ {
+  "id": "na-221",
+  "topic": "声调",
+  "type": "tf",
+  "question": "普通话已经没有入声。",
+  "answer": "对",
+  "explain": "Chữ nhập thanh cổ đã chia vào bốn thanh.",
+  "source": "Trang 88"
+ },
+ {
+  "id": "na-222",
+  "topic": "声调",
+  "type": "tf",
+  "question": "古代的“仄”包括平、上、去三声。",
+  "answer": "错",
+  "explain": "改正：仄包括上、去、入三声。",
+  "source": "Trang 87"
+ },
+ {
+  "id": "na-223",
+  "topic": "声调",
+  "type": "tf",
+  "question": "轻声是普通话的第五个独立声调。",
+  "answer": "错",
+  "explain": "改正：轻声是四声在一定条件下的变体，不是独立的声调。",
+  "source": "Trang 105"
+ },
+ {
+  "id": "na-224",
+  "topic": "音节和拼写",
+  "type": "tf",
+  "question": "普通话的一个音节最多有四个音素。",
+  "answer": "对",
+  "explain": "Ví dụ 强 qiáng: q-i-a-ng.",
+  "source": "Trang 94"
+ },
+ {
+  "id": "na-225",
+  "topic": "音节和拼写",
+  "type": "tf",
+  "question": "普通话音节可以有两个辅音相连。",
+  "answer": "错",
+  "explain": "改正：普通话音节没有两个辅音相连的情况；zh、ng 只是一个辅音。",
+  "source": "Trang 94"
+ },
+ {
+  "id": "na-226",
+  "topic": "音节和拼写",
+  "type": "tf",
+  "question": "普通话的音节都有韵腹和声调。",
+  "answer": "对",
+  "explain": "Có thể thiếu thanh mẫu phụ âm, 韵头, 韵尾.",
+  "source": "Trang 94"
+ },
+ {
+  "id": "na-227",
+  "topic": "音节和拼写",
+  "type": "tf",
+  "question": "j、q、x 能和合口呼韵母相拼。",
+  "answer": "错",
+  "explain": "改正：j、q、x 只能和齐齿呼、撮口呼韵母相拼。",
+  "source": "Trang 97"
+ },
+ {
+  "id": "na-228",
+  "topic": "音节和拼写",
+  "type": "tf",
+  "question": "o 韵母只拼唇音声母，uo 韵母不拼唇音声母。",
+  "answer": "对",
+  "explain": "Nên viết bo, không viết buo; viết duo, không viết do.",
+  "source": "Trang 97"
+ },
+ {
+  "id": "na-229",
+  "topic": "音节和拼写",
+  "type": "tf",
+  "question": "ong 可以自成音节，ueng 必须有辅音声母。",
+  "answer": "错",
+  "explain": "改正：相反：ong 必须与辅音声母相拼，ueng 没有辅音声母。",
+  "source": "Trang 97"
+ },
+ {
+  "id": "na-230",
+  "topic": "音节和拼写",
+  "type": "tf",
+  "question": "“女”和“居”的 ü 上两点都要省写。",
+  "answer": "错",
+  "explain": "改正：ü 与 j、q、x 相拼时省写两点，与 n、l 相拼时保留：nǚ，jū。",
+  "source": "Trang 100"
+ },
+ {
+  "id": "na-231",
+  "topic": "音节和拼写",
+  "type": "tf",
+  "question": "iu、ui 两个韵母的调号标在后面的字母上。",
+  "answer": "对",
+  "explain": "Ví dụ: qiúduì.",
+  "source": "Trang 100"
+ },
+ {
+  "id": "na-232",
+  "topic": "音变",
+  "type": "tf",
+  "question": "两个上声相连，前一个变成 35。",
+  "answer": "对",
+  "explain": "Ví dụ 水果, 了解.",
+  "source": "Trang 103"
+ },
+ {
+  "id": "na-233",
+  "topic": "音变",
+  "type": "tf",
+  "question": "上声在阴平、阳平、去声前读 35。",
+  "answer": "错",
+  "explain": "改正：上声在非上声前读 21（半上）。",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-234",
+  "topic": "音变",
+  "type": "tf",
+  "question": "“一”在去声前读 51。",
+  "answer": "错",
+  "explain": "改正：“一”在去声前读 35，如“一定”；在非去声前读 51。",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-235",
+  "topic": "音变",
+  "type": "tf",
+  "question": "“不”只在去声前变调，读 35。",
+  "answer": "对",
+  "explain": "Ví dụ 不怕, 不看.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-236",
+  "topic": "音变",
+  "type": "tf",
+  "question": "轻声只与音强有关。",
+  "answer": "错",
+  "explain": "改正：轻声与音长、音强、音高、音色都有关系，主要是音长变短。",
+  "source": "Trang 105"
+ },
+ {
+  "id": "na-237",
+  "topic": "音变",
+  "type": "tf",
+  "question": "“花儿”的“儿”是一个独立的音节。",
+  "answer": "错",
+  "explain": "改正：“儿”只表示卷舌动作，“花儿”是一个音节。",
+  "source": "Trang 108"
+ },
+ {
+  "id": "na-238",
+  "topic": "音变",
+  "type": "tf",
+  "question": "上声字后面的轻声音高比较高。",
+  "answer": "对",
+  "explain": "阴平, 阳平 sau thấp hơn; sau 去声 thấp nhất.",
+  "source": "Trang 105"
+ },
+ {
+  "id": "na-239",
+  "topic": "音位",
+  "type": "tf",
+  "question": "声调音位属于非音质音位，也叫超音段音位。",
+  "answer": "对",
+  "explain": "Vì cấu thành bởi 音高, không phải 音色.",
+  "source": "Trang 116"
+ },
+ {
+  "id": "na-240",
+  "topic": "音位",
+  "type": "tf",
+  "question": "条件变体可以在同一语音环境中自由替换。",
+  "answer": "错",
+  "explain": "改正：那是自由变体；条件变体各有出现的条件。",
+  "source": "Trang 116"
+ },
+ {
+  "id": "na-241",
+  "topic": "音位",
+  "type": "tf",
+  "question": "送气与不送气在普通话里没有辨义作用。",
+  "answer": "错",
+  "explain": "改正：有辨义作用，如“搭”和“他”。",
+  "source": "Trang 117"
+ },
+ {
+  "id": "na-242",
+  "topic": "语调",
+  "type": "tf",
+  "question": "句子的停顿、重音、句调等总称语调。",
+  "answer": "对",
+  "explain": "语调 rộng hơn 句调.",
+  "source": "Trang 124"
+ },
+ {
+  "id": "na-243",
+  "topic": "语调",
+  "type": "tf",
+  "question": "降调常用来表示疑问和反问。",
+  "answer": "错",
+  "explain": "改正：疑问、反问常用升调；降调常表示陈述、感叹、请求。",
+  "source": "Trang 127"
+ },
+ {
+  "id": "na-244",
+  "topic": "语音的性质",
+  "type": "mcq",
+  "question": "语音的本质属性是___。",
+  "options": [
+   "物理属性",
+   "生理属性",
+   "社会属性",
+   "自然属性"
+  ],
+  "answer": "社会属性",
+  "explain": "Vì ý nghĩa của âm do xã hội quy ước.",
+  "source": "Trang 35"
+ },
+ {
+  "id": "na-245",
+  "topic": "语音的性质",
+  "type": "mcq",
+  "question": "胡琴和口琴声音不同，主要因为___不同。",
+  "options": [
+   "共鸣器形状",
+   "发音体",
+   "发音方法",
+   "音长"
+  ],
+  "answer": "发音体",
+  "explain": "Một bên là dây đàn, một bên là lưỡi gà.",
+  "source": "Trang 37"
+ },
+ {
+  "id": "na-246",
+  "topic": "语音的性质",
+  "type": "mcq",
+  "question": "塞音 t 和擦音 s 音色不同，主要因为___不同。",
+  "options": [
+   "发音体",
+   "发音方法",
+   "音强",
+   "音高"
+  ],
+  "answer": "发音方法",
+  "explain": "Một âm bật ra, một âm cọ xát.",
+  "source": "Trang 37"
+ },
+ {
+  "id": "na-247",
+  "topic": "语音的性质",
+  "type": "mcq",
+  "question": "决定音高的是___。",
+  "options": [
+   "振幅",
+   "时间",
+   "波形",
+   "频率"
+  ],
+  "answer": "频率",
+  "explain": "Dao động càng nhanh âm càng cao.",
+  "source": "Trang 36"
+ },
+ {
+  "id": "na-248",
+  "topic": "语音的性质",
+  "type": "mcq",
+  "question": "决定音强的是___。",
+  "options": [
+   "声带长短",
+   "振幅",
+   "时间",
+   "频率"
+  ],
+  "answer": "振幅",
+  "explain": "Biên độ lớn thì âm mạnh.",
+  "source": "Trang 36"
+ },
+ {
+  "id": "na-249",
+  "topic": "语音的性质",
+  "type": "mcq",
+  "question": "汉语“妈、麻、马、骂”的区别主要在___。",
+  "options": [
+   "音强",
+   "音色",
+   "音长",
+   "音高"
+  ],
+  "answer": "音高",
+  "explain": "Thanh điệu do độ cao tạo nên.",
+  "source": "Trang 37"
+ },
+ {
+  "id": "na-250",
+  "topic": "语音的性质",
+  "type": "mcq",
+  "question": "“超音色成分”不包括___。",
+  "options": [
+   "音强",
+   "音色",
+   "音长",
+   "音高"
+  ],
+  "answer": "音色",
+  "explain": "音高, 音强, 音长 gọi chung là 超音色成分.",
+  "source": "Trang 37"
+ },
+ {
+  "id": "na-251",
+  "topic": "语音的性质",
+  "type": "mcq",
+  "question": "人的声带位于___。",
+  "options": [
+   "口腔",
+   "咽腔",
+   "喉头",
+   "气管"
+  ],
+  "answer": "喉头",
+  "explain": "Nằm giữa 喉头.",
+  "source": "Trang 38"
+ },
+ {
+  "id": "na-252",
+  "topic": "语音的性质",
+  "type": "mcq",
+  "question": "语音的动力是___。",
+  "options": [
+   "共鸣器",
+   "呼出的气流",
+   "声带",
+   "舌头"
+  ],
+  "answer": "呼出的气流",
+  "explain": "Phổi cung cấp luồng hơi.",
+  "source": "Trang 37"
+ },
+ {
+  "id": "na-253",
+  "topic": "语音的性质",
+  "type": "mcq",
+  "question": "“书”在英语里说 book，在汉语里说 shū，这说明语音具有___。",
+  "options": [
+   "物理属性",
+   "生理属性",
+   "社会属性",
+   "系统性"
+  ],
+  "answer": "社会属性",
+  "explain": "Âm và nghĩa không có liên hệ tất yếu.",
+  "source": "Trang 39"
+ },
+ {
+  "id": "na-254",
+  "topic": "语音的性质",
+  "type": "mcq",
+  "question": "口音和鼻音的不同，决定于___。",
+  "options": [
+   "嘴唇的圆展",
+   "声带的松紧",
+   "舌尖的位置",
+   "软腭和小舌的升降"
+  ],
+  "answer": "软腭和小舌的升降",
+  "explain": "Ngạc mềm nâng thì hơi ra miệng, hạ thì ra mũi.",
+  "source": "Trang 38"
+ },
+ {
+  "id": "na-255",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "从音色角度划分出来的最小语音单位是___。",
+  "options": [
+   "声母",
+   "音位",
+   "音素",
+   "音节"
+  ],
+  "answer": "音素",
+  "explain": "Phân biệt với 音位: từ góc độ phân biệt nghĩa.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-256",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "能区别意义的最小语音单位是___。",
+  "options": [
+   "调值",
+   "音位",
+   "音素",
+   "音节"
+  ],
+  "answer": "音位",
+  "explain": "Phân chia theo thuộc tính xã hội.",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-257",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "元音和辅音最主要的区别是___。",
+  "options": [
+   "声带是否振动",
+   "声音的长短",
+   "气流是否受阻碍",
+   "气流的强弱"
+  ],
+  "answer": "气流是否受阻碍",
+  "explain": "Ba điểm còn lại là khác biệt phụ hoặc không phải.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-258",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "只能作韵尾、不能作声母的辅音是___。",
+  "options": [
+   "l",
+   "m",
+   "n",
+   "ng"
+  ],
+  "answer": "ng",
+  "explain": "Trong tiếng phổ thông.",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-259",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "既能作声母又能作韵尾的辅音是___。",
+  "options": [
+   "m",
+   "n",
+   "ng",
+   "r"
+  ],
+  "answer": "n",
+  "explain": "Ví dụ 南 nán.",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-260",
+  "topic": "语音单位",
+  "type": "mcq",
+  "question": "“天安门”有几个音节、几个音素？",
+  "options": [
+   "2 个音节、9 个音素",
+   "3 个音节、10 个音素",
+   "3 个音节、8 个音素",
+   "3 个音节、9 个音素"
+  ],
+  "answer": "3 个音节、9 个音素",
+  "explain": "t-i-a-n, a-n, m-e-n = 4+2+3.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-261",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "“鲁，郎古切”中，“鲁”的声母取自___。",
+  "options": [
+   "切",
+   "古",
+   "郎",
+   "鲁"
+  ],
+  "answer": "郎",
+  "explain": "上字 lấy thanh mẫu: l.",
+  "source": "Trang 42"
+ },
+ {
+  "id": "na-262",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "“鲁，郎古切”中，“古”与“鲁”相同的是___。",
+  "options": [
+   "只有声调",
+   "声母",
+   "声母和声调",
+   "韵母和声调"
+  ],
+  "answer": "韵母和声调",
+  "explain": "下字 lấy vận mẫu và thanh điệu.",
+  "source": "Trang 42"
+ },
+ {
+  "id": "na-263",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "用一个同音字给另一个字注音的方法叫___。",
+  "options": [
+   "反切法",
+   "国际音标",
+   "注音符号",
+   "直音法"
+  ],
+  "answer": "直音法",
+  "explain": "Nhược điểm: có chữ không có đồng âm.",
+  "source": "Trang 42"
+ },
+ {
+  "id": "na-264",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "下列各项中，不属于《汉语拼音方案》用途的是___。",
+  "options": [
+   "拼写普通话",
+   "给汉字注音",
+   "记录一切语言的语音",
+   "音译人名地名"
+  ],
+  "answer": "记录一切语言的语音",
+  "explain": "Ghi âm mọi ngôn ngữ là việc của 国际音标.",
+  "source": "Trang 43"
+ },
+ {
+  "id": "na-265",
+  "topic": "记音和拼音方案",
+  "type": "mcq",
+  "question": "《汉语拼音方案》不包括___。",
+  "options": [
+   "国际音标表",
+   "声母表",
+   "字母表",
+   "隔音符号"
+  ],
+  "answer": "国际音标表",
+  "explain": "Gồm năm phần: 字母表, 声母表, 韵母表, 声调符号, 隔音符号.",
+  "source": "Trang 43"
+ },
+ {
+  "id": "na-266",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "普通话有多少个辅音？其中多少个能作声母？",
+  "options": [
+   "21 个，21 个",
+   "22 个，21 个",
+   "22 个，22 个",
+   "23 个，21 个"
+  ],
+  "answer": "22 个，21 个",
+  "explain": "ng không làm thanh mẫu.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-267",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "塞擦音的发音特点是___。",
+  "options": [
+   "先摩擦，后破裂",
+   "先破裂，后摩擦",
+   "只有摩擦",
+   "只有破裂"
+  ],
+  "answer": "先破裂，后摩擦",
+  "explain": "j q zh ch z c.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-268",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "下列各组声母全是塞音的是___。",
+  "options": [
+   "b d k",
+   "b f g",
+   "d j p",
+   "t z k"
+  ],
+  "answer": "b d k",
+  "explain": "塞音: b p d t g k.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-269",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "下列各组声母全是送气音的是___。",
+  "options": [
+   "b t ch",
+   "k z q",
+   "p c q",
+   "t s ch"
+  ],
+  "answer": "p c q",
+  "explain": "Sáu âm bật hơi: p t k q ch c.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-270",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "下列各组声母全是浊音的是___。",
+  "options": [
+   "l d m",
+   "m b n",
+   "m l r",
+   "n r h"
+  ],
+  "answer": "m l r",
+  "explain": "Đục: m n l r.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-271",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "下列各组声母发音部位相同的是___。",
+  "options": [
+   "b p f m",
+   "d t n l",
+   "g k j h",
+   "z c zh s"
+  ],
+  "answer": "d t n l",
+  "explain": "Đều là 舌尖中.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-272",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "发音时气流从舌头两边通过的是___。",
+  "options": [
+   "h",
+   "l",
+   "n",
+   "r"
+  ],
+  "answer": "l",
+  "explain": "边音 duy nhất.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-273",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "“零声母”音节是指___。",
+  "options": [
+   "没有声调的音节",
+   "没有辅音声母的音节",
+   "没有韵尾的音节",
+   "没有韵母的音节"
+  ],
+  "answer": "没有辅音声母的音节",
+  "explain": "Ví dụ 爱, 文, 月.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-274",
+  "topic": "声母和辅音",
+  "type": "mcq",
+  "question": "下列各字中，声母不是舌尖后音的是___。",
+  "options": [
+   "三",
+   "中",
+   "山",
+   "日"
+  ],
+  "answer": "三",
+  "explain": "三 sān là 舌尖前.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-275",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "i 和 ü 的区别在于___。",
+  "options": [
+   "唇形的圆展",
+   "开口度的大小",
+   "舌位的前后",
+   "舌位的高低"
+  ],
+  "answer": "唇形的圆展",
+  "explain": "Giữ nguyên lưỡi, tròn môi lại là ra ü.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-276",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "o 和 e 的区别在于___。",
+  "options": [
+   "唇形的圆展",
+   "声带是否振动",
+   "舌位的前后",
+   "舌位的高低"
+  ],
+  "answer": "唇形的圆展",
+  "explain": "o tròn môi, e không.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-277",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "i 和 u 的不同在于___。",
+  "options": [
+   "只有唇形",
+   "只有舌位高低",
+   "舌位前后和唇形",
+   "舌位高低"
+  ],
+  "answer": "舌位前后和唇形",
+  "explain": "i trước, không tròn; u sau, tròn.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-278",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "舌面元音的发音由哪三方面决定？",
+  "options": [
+   "清浊、舌位前后、唇形",
+   "舌位高低、舌位前后、唇形圆展",
+   "舌位高低、送气与否、唇形圆展",
+   "音高、音强、音长"
+  ],
+  "answer": "舌位高低、舌位前后、唇形圆展",
+  "explain": "Dùng để miêu tả mọi 舌面元音.",
+  "source": "Trang 66"
+ },
+ {
+  "id": "na-279",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "-i[ɿ] 只出现在哪组声母后面？",
+  "options": [
+   "d t n l",
+   "j q x",
+   "z c s",
+   "zh ch sh r"
+  ],
+  "answer": "z c s",
+  "explain": "-i[ʅ] mới đi với zh ch sh r.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-280",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "下列各组全是中响复元音的是___。",
+  "options": [
+   "ai ei ao ou",
+   "ia ie ua uo",
+   "iao ai uo iou",
+   "iao iou uai uei"
+  ],
+  "answer": "iao iou uai uei",
+  "explain": "Bốn âm.",
+  "source": "Trang 70"
+ },
+ {
+  "id": "na-281",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "下列各组全是后响复元音的是___。",
+  "options": [
+   "ai ei ao ou",
+   "ia ai ua ao",
+   "ia ie ua uo üe",
+   "iao iou uai uei"
+  ],
+  "answer": "ia ie ua uo üe",
+  "explain": "Năm âm.",
+  "source": "Trang 69"
+ },
+ {
+  "id": "na-282",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "普通话的带鼻音韵母有___个。",
+  "options": [
+   "10",
+   "13",
+   "15",
+   "16"
+  ],
+  "answer": "16",
+  "explain": "8 前鼻音 + 8 后鼻音.",
+  "source": "Trang 72"
+ },
+ {
+  "id": "na-283",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "单元音韵母、复元音韵母、带鼻音韵母的数目依次是___。",
+  "options": [
+   "10、13、16",
+   "10、16、13",
+   "13、10、16",
+   "7、13、19"
+  ],
+  "answer": "10、13、16",
+  "explain": "Tổng 39.",
+  "source": "Trang 72"
+ },
+ {
+  "id": "na-284",
+  "topic": "韵母和元音",
+  "type": "mcq",
+  "question": "“ê”单独成音节时，代表的字是___。",
+  "options": [
+   "儿",
+   "欸",
+   "爱",
+   "鹅"
+  ],
+  "answer": "欸",
+  "explain": "Trong tiếng phổ thông chỉ có một chữ.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-285",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "分四呼的根据是___。",
+  "options": [
+   "声母的发音部位",
+   "声调",
+   "韵尾",
+   "韵母开头元音的唇形和舌位"
+  ],
+  "answer": "韵母开头元音的唇形和舌位",
+  "explain": "Xem âm đọc thực tế ở đầu vận mẫu.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-286",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "下列各组全属于撮口呼的是___。",
+  "options": [
+   "iou üan ün",
+   "ü ong iong",
+   "ü üe iong",
+   "ün u üe"
+  ],
+  "answer": "ü üe iong",
+  "explain": "iong = [yŋ].",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-287",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "下列各组全属于开口呼的是___。",
+  "options": [
+   "-i[ʅ] in ou",
+   "er -i[ɿ] ang",
+   "er i ang",
+   "ong a ei"
+  ],
+  "answer": "er -i[ɿ] ang",
+  "explain": "开口呼: đầu vận mẫu không phải i u ü.",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-288",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "下列各组全属于合口呼的是___。",
+  "options": [
+   "ong uen u",
+   "ong ün u",
+   "ou uo u",
+   "uei iong ua"
+  ],
+  "answer": "ong uen u",
+  "explain": "ong = [uŋ].",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-289",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "普通话的韵尾一共有___。",
+  "options": [
+   "i、o、n、ng 四个",
+   "i、u、n、ng 四个",
+   "i、u、ü、n、ng 五个",
+   "n、ng 两个"
+  ],
+  "answer": "i、u、n、ng 四个",
+  "explain": "o trong ao, iao thực ra là u.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-290",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "下列音节中，韵头、韵腹、韵尾俱全的是___。",
+  "options": [
+   "好 hǎo",
+   "学 xué",
+   "心 xīn",
+   "远 yuǎn"
+  ],
+  "answer": "远 yuǎn",
+  "explain": "ü-a-n đủ ba phần.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-291",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "下列音节中，只有韵腹的是___。",
+  "options": [
+   "月 yuè",
+   "有 yǒu",
+   "英 yīng",
+   "鱼 yú"
+  ],
+  "answer": "鱼 yú",
+  "explain": "y chỉ là chữ cách âm.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-292",
+  "topic": "韵母结构和四呼",
+  "type": "mcq",
+  "question": "下列音节中，没有韵头的是___。",
+  "options": [
+   "修 xiū",
+   "军 jūn",
+   "学 xué",
+   "归 guī"
+  ],
+  "answer": "军 jūn",
+  "explain": "ün: 韵腹 ü + 韵尾 n.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-293",
+  "topic": "押韵",
+  "type": "mcq",
+  "question": "下列各组字可以押韵的是___。",
+  "options": [
+   "光、香、床",
+   "家、哥、姑",
+   "山、生、深",
+   "来、累、楼"
+  ],
+  "answer": "光、香、床",
+  "explain": "韵腹 a + 韵尾 ng.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "na-294",
+  "topic": "押韵",
+  "type": "mcq",
+  "question": "下列各组字可以押韵的是___。",
+  "options": [
+   "心、星、声",
+   "花、家、沙",
+   "花、火、河",
+   "高、沟、桥"
+  ],
+  "answer": "花、家、沙",
+  "explain": "Đều có 韵腹 a, không 韵尾.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "na-295",
+  "topic": "押韵",
+  "type": "mcq",
+  "question": "下列各组字不能押韵的是___。",
+  "options": [
+   "天、船、班",
+   "好、桥、高",
+   "灯、东、当",
+   "牛、楼、秋"
+  ],
+  "answer": "灯、东、当",
+  "explain": "eng, ong, ang có 韵腹 khác nhau.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "na-296",
+  "topic": "押韵",
+  "type": "mcq",
+  "question": "“天、宽、远、山”能押韵，因为它们___。",
+  "options": [
+   "声母相同",
+   "声调相同",
+   "韵母完全相同",
+   "韵腹和韵尾相同"
+  ],
+  "answer": "韵腹和韵尾相同",
+  "explain": "ian uan üan an: đều a + n, 韵头 khác nhau vẫn được.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "na-297",
+  "topic": "押韵",
+  "type": "mcq",
+  "question": "“韵”和“韵母”的区别在于，“韵”不包括___。",
+  "options": [
+   "韵头",
+   "韵尾",
+   "韵腹",
+   "韵身"
+  ],
+  "answer": "韵头",
+  "explain": "韵 = 韵腹 + 韵尾.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "na-298",
+  "topic": "押韵",
+  "type": "mcq",
+  "question": "明清以来北方说唱文学押韵用的是___。",
+  "options": [
+   "十三辙",
+   "十八韵",
+   "十四韵",
+   "平水韵"
+  ],
+  "answer": "十三辙",
+  "explain": "合辙 = 押韵.",
+  "source": "Trang 75"
+ },
+ {
+  "id": "na-299",
+  "topic": "声调",
+  "type": "mcq",
+  "question": "普通话阳平的调值是___。",
+  "options": [
+   "214",
+   "35",
+   "51",
+   "55"
+  ],
+  "answer": "35",
+  "explain": "中升调.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "na-300",
+  "topic": "声调",
+  "type": "mcq",
+  "question": "普通话去声的调值是___。",
+  "options": [
+   "214",
+   "35",
+   "51",
+   "55"
+  ],
+  "answer": "51",
+  "explain": "全降调.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "na-301",
+  "topic": "声调",
+  "type": "mcq",
+  "question": "描写调值一般采用___。",
+  "options": [
+   "五度标记法",
+   "反切法",
+   "四角标调法",
+   "直音法"
+  ],
+  "answer": "五度标记法",
+  "explain": "Triệu Nguyên Nhậm đề ra.",
+  "source": "Trang 84"
+ },
+ {
+  "id": "na-302",
+  "topic": "声调",
+  "type": "mcq",
+  "question": "声调的实际读音叫___。",
+  "options": [
+   "句调",
+   "调值",
+   "调号",
+   "调类"
+  ],
+  "answer": "调值",
+  "explain": "Loại thanh điệu gọi là 调类.",
+  "source": "Trang 84"
+ },
+ {
+  "id": "na-303",
+  "topic": "声调",
+  "type": "mcq",
+  "question": "普通话四声的调型依次是___。",
+  "options": [
+   "升、平、降、曲",
+   "平、升、曲、降",
+   "平、升、降、曲",
+   "平、曲、升、降"
+  ],
+  "answer": "平、升、曲、降",
+  "explain": "Một bằng, hai lên, ba uốn, bốn xuống.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "na-304",
+  "topic": "声调",
+  "type": "mcq",
+  "question": "古全浊声母入声字，在普通话里多读___。",
+  "options": [
+   "上声",
+   "去声",
+   "阳平",
+   "阴平"
+  ],
+  "answer": "阳平",
+  "explain": "Ví dụ 白, 学, 直.",
+  "source": "Trang 86"
+ },
+ {
+  "id": "na-305",
+  "topic": "声调",
+  "type": "mcq",
+  "question": "古次浊声母入声字，在普通话里多读___。",
+  "options": [
+   "上声",
+   "去声",
+   "阳平",
+   "阴平"
+  ],
+  "answer": "去声",
+  "explain": "Ví dụ 木, 绿, 日.",
+  "source": "Trang 86"
+ },
+ {
+  "id": "na-306",
+  "topic": "声调",
+  "type": "mcq",
+  "question": "下列各字中，今读阳平的是___。",
+  "options": [
+   "出",
+   "国",
+   "月",
+   "百"
+  ],
+  "answer": "国",
+  "explain": "国 guó 35.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "na-307",
+  "topic": "音节和拼写",
+  "type": "mcq",
+  "question": "能和四呼韵母都相拼的声母是___。",
+  "options": [
+   "g k h",
+   "j q x",
+   "n l",
+   "zh ch sh r"
+  ],
+  "answer": "n l",
+  "explain": "Ngoài ra còn 零声母.",
+  "source": "Trang 97"
+ },
+ {
+  "id": "na-308",
+  "topic": "音节和拼写",
+  "type": "mcq",
+  "question": "j、q、x 能和哪两呼相拼？",
+  "options": [
+   "合口呼、撮口呼",
+   "开口呼、合口呼",
+   "开口呼、齐齿呼",
+   "齐齿呼、撮口呼"
+  ],
+  "answer": "齐齿呼、撮口呼",
+  "explain": "Ngược với g k h, zh ch sh r, z c s.",
+  "source": "Trang 97"
+ },
+ {
+  "id": "na-309",
+  "topic": "音节和拼写",
+  "type": "mcq",
+  "question": "b、p、m 拼合口呼时，只限于韵母___。",
+  "options": [
+   "u",
+   "ua",
+   "uei",
+   "uo"
+  ],
+  "answer": "u",
+  "explain": "bu pu mu.",
+  "source": "Trang 97"
+ },
+ {
+  "id": "na-310",
+  "topic": "音节和拼写",
+  "type": "mcq",
+  "question": "下列拼写正确的是___。",
+  "options": [
+   "yuányīng（原因）",
+   "yuányīn（原因）",
+   "yüányīn（原因）",
+   "üányīn（原因）"
+  ],
+  "answer": "yuányīn（原因）",
+  "explain": "üan không thanh mẫu viết yuan.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-311",
+  "topic": "音节和拼写",
+  "type": "mcq",
+  "question": "下列词需要用隔音符号的是___。",
+  "options": [
+   "上海",
+   "北京",
+   "南宁",
+   "西安"
+  ],
+  "answer": "西安",
+  "explain": "Xi'an, nếu không sẽ lẫn với xian.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-312",
+  "topic": "音节和拼写",
+  "type": "mcq",
+  "question": "“归”（阴平）标调正确的是___。",
+  "options": [
+   "guì",
+   "guī",
+   "gúi",
+   "gūi"
+  ],
+  "answer": "guī",
+  "explain": "ui đánh dấu ở chữ sau.",
+  "source": "Trang 100"
+ },
+ {
+  "id": "na-313",
+  "topic": "音节和拼写",
+  "type": "mcq",
+  "question": "“居”写成 jū 而不写 jǖ，因为 j 不能和___相拼。",
+  "options": [
+   "合口呼",
+   "撮口呼",
+   "零声母",
+   "齐齿呼"
+  ],
+  "answer": "合口呼",
+  "explain": "Bỏ hai chấm cũng không nhầm thành u.",
+  "source": "Trang 100"
+ },
+ {
+  "id": "na-314",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“水果”中“水”的实际调值是___。",
+  "options": [
+   "21",
+   "214",
+   "35",
+   "51"
+  ],
+  "answer": "35",
+  "explain": "Hai 上声 liền nhau.",
+  "source": "Trang 103"
+ },
+ {
+  "id": "na-315",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“首都”中“首”的实际调值是___。",
+  "options": [
+   "21",
+   "214",
+   "35",
+   "55"
+  ],
+  "answer": "21",
+  "explain": "上声 trước 非上声.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-316",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“一定”中“一”的实际调值是___。",
+  "options": [
+   "21",
+   "35",
+   "51",
+   "55"
+  ],
+  "answer": "35",
+  "explain": "Trước 去声.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-317",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“一年”中“一”的实际调值是___。",
+  "options": [
+   "21",
+   "35",
+   "51",
+   "55"
+  ],
+  "answer": "51",
+  "explain": "Trước 非去声.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-318",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“第一”中“一”的实际调值是___。",
+  "options": [
+   "21",
+   "35",
+   "51",
+   "55"
+  ],
+  "answer": "55",
+  "explain": "Số thứ tự: đọc nguyên điệu.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-319",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“不”在下列哪个词里变读 35？",
+  "options": [
+   "不吃",
+   "不同",
+   "不怕",
+   "不想"
+  ],
+  "answer": "不怕",
+  "explain": "Chỉ biến điệu trước 去声.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-320",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“想一想”中的“一”读___。",
+  "options": [
+   "35",
+   "51",
+   "55",
+   "轻声"
+  ],
+  "answer": "轻声",
+  "explain": "Kẹp giữa động từ lặp lại.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-321",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“展览馆”（双单格）的实际调值是___。",
+  "options": [
+   "21+35+214",
+   "214+214+214",
+   "35+21+214",
+   "35+35+214"
+  ],
+  "answer": "35+35+214",
+  "explain": "展览｜馆.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-322",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“纸老虎”（单双格）的实际调值是___。",
+  "options": [
+   "21+35+214",
+   "214+35+214",
+   "35+21+214",
+   "35+35+214"
+  ],
+  "answer": "21+35+214",
+  "explain": "纸｜老虎.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-323",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "下列词中，“子”不读轻声的是___。",
+  "options": [
+   "刀子",
+   "原子",
+   "桌子",
+   "瓶子"
+  ],
+  "answer": "原子",
+  "explain": "“子” là ngữ tố thực.",
+  "source": "Trang 106"
+ },
+ {
+  "id": "na-324",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“大意”（疏忽）和“大意”（主要意思）靠什么区别？",
+  "options": [
+   "儿化",
+   "变调",
+   "轻声",
+   "送气"
+  ],
+  "answer": "轻声",
+  "explain": "Đọc nhẹ là 形容词, đọc 去声 là 名词.",
+  "source": "Trang 107"
+ },
+ {
+  "id": "na-325",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“眼—眼儿”说明儿化可以___。",
+  "options": [
+   "区别声母",
+   "区别词义",
+   "增加音节",
+   "改变声调"
+  ],
+  "answer": "区别词义",
+  "explain": "眼儿 là lỗ nhỏ.",
+  "source": "Trang 109"
+ },
+ {
+  "id": "na-326",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“天啊”中的“啊”实际读作___。",
+  "options": [
+   "na（哪）",
+   "nga（啊）",
+   "wa（哇）",
+   "ya（呀）"
+  ],
+  "answer": "na（哪）",
+  "explain": "Âm cuối là n.",
+  "source": "Trang 110"
+ },
+ {
+  "id": "na-327",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“好啊”中的“啊”实际读作___。",
+  "options": [
+   "na（哪）",
+   "ra（啊）",
+   "wa（哇）",
+   "ya（呀）"
+  ],
+  "answer": "wa（哇）",
+  "explain": "ao kết thúc bằng u.",
+  "source": "Trang 110"
+ },
+ {
+  "id": "na-328",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“谁啊”中的“啊”实际读作___。",
+  "options": [
+   "na（哪）",
+   "nga（啊）",
+   "wa（哇）",
+   "ya（呀）"
+  ],
+  "answer": "ya（呀）",
+  "explain": "Âm cuối là i.",
+  "source": "Trang 110"
+ },
+ {
+  "id": "na-329",
+  "topic": "音位",
+  "type": "mcq",
+  "question": "/a/ 在 ian 中的变体是___。",
+  "options": [
+   "[A]",
+   "[a]",
+   "[ɑ]",
+   "[ɛ]"
+  ],
+  "answer": "[ɛ]",
+  "explain": "Giữa i và n.",
+  "source": "Trang 116"
+ },
+ {
+  "id": "na-330",
+  "topic": "音位",
+  "type": "mcq",
+  "question": "/a/ 在 ang、ao 中的变体是___。",
+  "options": [
+   "[A]",
+   "[a]",
+   "[ɑ]",
+   "[ɛ]"
+  ],
+  "answer": "[ɑ]",
+  "explain": "Chịu ảnh hưởng của 韵尾 phía sau.",
+  "source": "Trang 116"
+ },
+ {
+  "id": "na-331",
+  "topic": "音位",
+  "type": "mcq",
+  "question": "/a/ 在没有韵尾的音节中的变体是___。",
+  "options": [
+   "[A]",
+   "[a]",
+   "[ɑ]",
+   "[ɛ]"
+  ],
+  "answer": "[A]",
+  "explain": "Ví dụ 啊, 家, 花.",
+  "source": "Trang 116"
+ },
+ {
+  "id": "na-332",
+  "topic": "音位",
+  "type": "mcq",
+  "question": "“搭”和“他”的区别特征是___。",
+  "options": [
+   "发音部位",
+   "声调",
+   "清与浊",
+   "送气与不送气"
+  ],
+  "answer": "送气与不送气",
+  "explain": "/t/ và /tʻ/.",
+  "source": "Trang 117"
+ },
+ {
+  "id": "na-333",
+  "topic": "音位",
+  "type": "mcq",
+  "question": "归纳音位最重要的标准是___。",
+  "options": [
+   "书写形式",
+   "辨义功能",
+   "音强",
+   "音长"
+  ],
+  "answer": "辨义功能",
+  "explain": "Còn có 互补分布 và 音感差异.",
+  "source": "Trang 117"
+ },
+ {
+  "id": "na-334",
+  "topic": "语调",
+  "type": "mcq",
+  "question": "“难道我是个小孩？”应该用___。",
+  "options": [
+   "升调",
+   "平调",
+   "曲调",
+   "降调"
+  ],
+  "answer": "升调",
+  "explain": "Phản vấn, nghi vấn: lên giọng.",
+  "source": "Trang 127"
+ },
+ {
+  "id": "na-335",
+  "topic": "语调",
+  "type": "mcq",
+  "question": "表示含蓄、讽刺，常用___。",
+  "options": [
+   "升调",
+   "平调",
+   "曲调",
+   "降调"
+  ],
+  "answer": "曲调",
+  "explain": "Lên rồi xuống hoặc ngược lại.",
+  "source": "Trang 127"
+ },
+ {
+  "id": "na-336",
+  "topic": "语调",
+  "type": "mcq",
+  "question": "说“我知道你会唱歌”，要表示“别人不知道”，重音应放在___上。",
+  "options": [
+   "会",
+   "唱歌",
+   "我",
+   "知道"
+  ],
+  "answer": "我",
+  "explain": "逻辑重音 đặt vào chữ cần nhấn.",
+  "source": "Trang 126"
+ },
+ {
+  "id": "na-337",
+  "topic": "方音辨正",
+  "type": "mcq",
+  "question": "把“牛奶”读成“刘来”，问题是___。",
+  "options": [
+   "f、h 不分",
+   "n、l 不分",
+   "前后鼻音不分",
+   "平翘舌不分"
+  ],
+  "answer": "n、l 不分",
+  "explain": "n 鼻音, l 边音.",
+  "source": "Trang 54"
+ },
+ {
+  "id": "na-338",
+  "topic": "方音辨正",
+  "type": "mcq",
+  "question": "把“诗人”读成“私人”，问题是___。",
+  "options": [
+   "f、h 不分",
+   "n、l 不分",
+   "前后鼻音不分",
+   "平翘舌不分"
+  ],
+  "answer": "平翘舌不分",
+  "explain": "sh đọc thành s.",
+  "source": "Trang 54"
+ },
+ {
+  "id": "na-339",
+  "topic": "方音辨正",
+  "type": "mcq",
+  "question": "把“人民”读成“人名”，问题是___。",
+  "options": [
+   "i、ü 不分",
+   "n、l 不分",
+   "前后鼻音不分",
+   "平翘舌不分"
+  ],
+  "answer": "前后鼻音不分",
+  "explain": "in và ing.",
+  "source": "Trang 76"
+ },
+ {
+  "id": "na-340",
+  "topic": "方音辨正",
+  "type": "mcq",
+  "question": "把“大雨”读成“大姨”一类的错误，问题是___。",
+  "options": [
+   "i、ü 不分",
+   "n、l 不分",
+   "o、e 不分",
+   "前后鼻音不分"
+  ],
+  "answer": "i、ü 不分",
+  "explain": "Thiếu tròn môi.",
+  "source": "Trang 77"
+ },
+ {
+  "id": "na-341",
+  "topic": "方音辨正",
+  "type": "mcq",
+  "question": "捏住鼻孔就发不好的声母是___。",
+  "options": [
+   "h",
+   "l",
+   "n",
+   "s"
+  ],
+  "answer": "n",
+  "explain": "Cách thử phân biệt n và l.",
+  "source": "Trang 54"
+ },
+ {
+  "id": "na-342",
+  "topic": "方音辨正",
+  "type": "mcq",
+  "question": "吴方言的浊塞音声母字，在普通话里读送气清音的一般是___。",
+  "options": [
+   "上声字",
+   "入声字",
+   "去声字",
+   "平声字"
+  ],
+  "answer": "平声字",
+  "explain": "平声送气, 仄声不送气: 同 t, 动 洞 毒 d.",
+  "source": "Trang 55"
+ },
+ {
+  "id": "na-343",
+  "topic": "方音辨正",
+  "type": "mcq",
+  "question": "把“峰 fēng”读成“fong”，违反的规律是___。",
+  "options": [
+   "eng 不能与唇音声母相拼",
+   "f 不能与开口呼相拼",
+   "ong 不能与唇音声母相拼",
+   "ong 不能与辅音声母相拼"
+  ],
+  "answer": "ong 不能与唇音声母相拼",
+  "explain": "Gặp thanh mẫu môi thì đổi thành eng.",
+  "source": "Trang 77"
+ },
+ {
+  "id": "na-344",
+  "topic": "语音的性质",
+  "type": "concept",
+  "question": "语音具有物理属性、生理属性和___属性。",
+  "answer": [
+   "社会"
+  ],
+  "explain": "Thuộc tính xã hội là bản chất.",
+  "source": "Trang 35"
+ },
+ {
+  "id": "na-345",
+  "topic": "语音的性质",
+  "type": "concept",
+  "question": "语音的四要素是音高、音强、音长和___。",
+  "answer": [
+   "音色",
+   "音质"
+  ],
+  "explain": "音色 còn gọi là 音质.",
+  "source": "Trang 36"
+ },
+ {
+  "id": "na-346",
+  "topic": "语音的性质",
+  "type": "concept",
+  "question": "发音体在一定时间内振动次数的多少叫___。",
+  "answer": [
+   "频率"
+  ],
+  "explain": "Quyết định 音高.",
+  "source": "Trang 36"
+ },
+ {
+  "id": "na-347",
+  "topic": "语音的性质",
+  "type": "concept",
+  "question": "发音体振动的幅度叫___。",
+  "answer": [
+   "振幅"
+  ],
+  "explain": "Quyết định 音强.",
+  "source": "Trang 36"
+ },
+ {
+  "id": "na-348",
+  "topic": "语音的性质",
+  "type": "concept",
+  "question": "两片声带之间的空隙叫___。",
+  "answer": [
+   "声门"
+  ],
+  "explain": "Mở khi thở, khép khi phát âm.",
+  "source": "Trang 38"
+ },
+ {
+  "id": "na-349",
+  "topic": "语音单位",
+  "type": "concept",
+  "question": "音素分为元音和___两大类。",
+  "answer": [
+   "辅音"
+  ],
+  "explain": "还有母音 / 子音 là tên khác.",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-350",
+  "topic": "语音单位",
+  "type": "concept",
+  "question": "韵母位于音节的后段，由元音或元音加___构成。",
+  "answer": [
+   "辅音",
+   "鼻辅音"
+  ],
+  "explain": "Ví dụ an, eng.",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-351",
+  "topic": "记音和拼音方案",
+  "type": "concept",
+  "question": "用两个汉字给另一个汉字注音的方法叫___。",
+  "answer": [
+   "反切",
+   "反切法"
+  ],
+  "explain": "上字 lấy thanh, 下字 lấy vận và điệu.",
+  "source": "Trang 42"
+ },
+ {
+  "id": "na-352",
+  "topic": "记音和拼音方案",
+  "type": "concept",
+  "question": "《汉语拼音方案》包括字母表、声母表、韵母表、声调符号和___五部分。",
+  "answer": [
+   "隔音符号"
+  ],
+  "explain": "Dấu '.",
+  "source": "Trang 46"
+ },
+ {
+  "id": "na-353",
+  "topic": "声母和辅音",
+  "type": "concept",
+  "question": "发音时，气流受到阻碍的位置叫___。",
+  "answer": [
+   "发音部位"
+  ],
+  "explain": "Bảy vị trí.",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-354",
+  "topic": "声母和辅音",
+  "type": "concept",
+  "question": "辅音发音的过程分为成阻、持阻和___三个阶段。",
+  "answer": [
+   "除阻"
+  ],
+  "explain": "Phụ âm cuối n, ng không có 除阻.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-355",
+  "topic": "声母和辅音",
+  "type": "concept",
+  "question": "发音时声带振动的辅音叫___。",
+  "answer": [
+   "浊音",
+   "带音",
+   "浊辅音"
+  ],
+  "explain": "Ngược lại là 清音.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-356",
+  "topic": "声母和辅音",
+  "type": "concept",
+  "question": "没有辅音声母的音节叫___音节。",
+  "answer": [
+   "零声母"
+  ],
+  "explain": "Ví dụ 爱.",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-357",
+  "topic": "声母和辅音",
+  "type": "concept",
+  "question": "按阻碍方式，普通话声母分为塞音、擦音、___、鼻音和边音。",
+  "answer": [
+   "塞擦音"
+  ],
+  "explain": "Năm loại.",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-358",
+  "topic": "韵母和元音",
+  "type": "concept",
+  "question": "单元音分为舌面元音、___元音和卷舌元音。",
+  "answer": [
+   "舌尖"
+  ],
+  "explain": "7 + 2 + 1 = 10.",
+  "source": "Trang 67"
+ },
+ {
+  "id": "na-359",
+  "topic": "韵母和元音",
+  "type": "concept",
+  "question": "ai、ei、ao、ou 叫___复元音。",
+  "answer": [
+   "前响"
+  ],
+  "explain": "Âm đầu vang nhất.",
+  "source": "Trang 69"
+ },
+ {
+  "id": "na-360",
+  "topic": "韵母和元音",
+  "type": "concept",
+  "question": "iao、iou、uai、uei 叫___复元音。",
+  "answer": [
+   "中响"
+  ],
+  "explain": "Âm giữa vang nhất.",
+  "source": "Trang 70"
+ },
+ {
+  "id": "na-361",
+  "topic": "韵母结构和四呼",
+  "type": "concept",
+  "question": "韵母的结构可以分为韵头、韵腹和___。",
+  "answer": [
+   "韵尾"
+  ],
+  "explain": "韵头 còn gọi 介音.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-362",
+  "topic": "韵母结构和四呼",
+  "type": "concept",
+  "question": "韵头又叫___。",
+  "answer": [
+   "介音"
+  ],
+  "explain": "Nằm giữa thanh mẫu và 韵腹.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-363",
+  "topic": "韵母结构和四呼",
+  "type": "concept",
+  "question": "韵腹是韵母的主干，又叫___元音。",
+  "answer": [
+   "主要"
+  ],
+  "explain": "Âm vang nhất.",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-364",
+  "topic": "韵母结构和四呼",
+  "type": "concept",
+  "question": "“四呼”是指开口呼、齐齿呼、合口呼和___。",
+  "answer": [
+   "撮口呼"
+  ],
+  "explain": "Theo âm đầu vận mẫu.",
+  "source": "Trang 70"
+ },
+ {
+  "id": "na-365",
+  "topic": "押韵",
+  "type": "concept",
+  "question": "押韵又叫___。",
+  "answer": [
+   "压韵",
+   "合辙"
+  ],
+  "explain": "Yêu cầu 韵腹 và 韵尾 giống nhau.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "na-366",
+  "topic": "声调",
+  "type": "concept",
+  "question": "声调的种类叫___。",
+  "answer": [
+   "调类"
+  ],
+  "explain": "Tiếng phổ thông có bốn.",
+  "source": "Trang 84"
+ },
+ {
+  "id": "na-367",
+  "topic": "声调",
+  "type": "concept",
+  "question": "普通话四声的调值依次是 55、35、214 和___。",
+  "answer": [
+   "51"
+  ],
+  "explain": "去声.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "na-368",
+  "topic": "声调",
+  "type": "concept",
+  "question": "古代的“仄声”是上声、去声和___的总称。",
+  "answer": [
+   "入声",
+   "入"
+  ],
+  "explain": "平仄.",
+  "source": "Trang 87"
+ },
+ {
+  "id": "na-369",
+  "topic": "音节和拼写",
+  "type": "concept",
+  "question": "y 和 w 是___字母，不是声母。",
+  "answer": [
+   "隔音"
+  ],
+  "explain": "Giúp phân ranh giới âm tiết.",
+  "source": "Trang 98"
+ },
+ {
+  "id": "na-370",
+  "topic": "音节和拼写",
+  "type": "concept",
+  "question": "iou、uei、uen 前面加辅音声母时，写成 iu、ui 和___。",
+  "answer": [
+   "un"
+  ],
+  "explain": "Ví dụ 论 lùn.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-371",
+  "topic": "音变",
+  "type": "concept",
+  "question": "普通话常见的音变有变调、轻声、___和“啊”的音变。",
+  "answer": [
+   "儿化"
+  ],
+  "explain": "Bốn loại chính.",
+  "source": "Trang 103"
+ },
+ {
+  "id": "na-372",
+  "topic": "音变",
+  "type": "concept",
+  "question": "上声在非上声前读作___（写调值）。",
+  "answer": [
+   "21",
+   "211"
+  ],
+  "explain": "Gọi là 半上.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-373",
+  "topic": "音位",
+  "type": "concept",
+  "question": "音位在不同语音环境里的具体表现形式叫___。",
+  "answer": [
+   "音位变体"
+  ],
+  "explain": "Gồm 条件变体 và 自由变体.",
+  "source": "Trang 116"
+ },
+ {
+  "id": "na-374",
+  "topic": "音位",
+  "type": "concept",
+  "question": "音位变体分为条件变体和___变体。",
+  "answer": [
+   "自由"
+  ],
+  "explain": "Thay thế nhau tự do mà không đổi nghĩa.",
+  "source": "Trang 116"
+ },
+ {
+  "id": "na-375",
+  "topic": "语调",
+  "type": "concept",
+  "question": "重音分为语法重音和___重音。",
+  "answer": [
+   "逻辑"
+  ],
+  "explain": "Nhấn mạnh ý người nói.",
+  "source": "Trang 126"
+ },
+ {
+  "id": "na-376",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：抓 jua → ___",
+  "answer": [
+   "zhua"
+  ],
+  "explain": "j không ghép với 合口呼.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-377",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：夏 xa → ___",
+  "answer": [
+   "xia"
+  ],
+  "explain": "x không ghép với 开口呼.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-378",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：风 fong → ___",
+  "answer": [
+   "feng"
+  ],
+  "explain": "ong không ghép với thanh mẫu môi.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-379",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：破 puo → ___",
+  "answer": [
+   "po"
+  ],
+  "explain": "Thanh mẫu môi ghép với o, không ghép uo.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-380",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：多 do → ___",
+  "answer": [
+   "duo"
+  ],
+  "explain": "o chỉ ghép với thanh mẫu môi.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-381",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：精 zing → ___",
+  "answer": [
+   "jing"
+  ],
+  "explain": "z không ghép với 齐齿呼.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-382",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：通 tueng → ___",
+  "answer": [
+   "tong"
+  ],
+  "explain": "ueng không đi với thanh mẫu phụ âm.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-383",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：翁 ong → ___",
+  "answer": [
+   "weng"
+  ],
+  "explain": "ong không đứng riêng.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-384",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：雪 xie → ___",
+  "answer": [
+   "xue"
+  ],
+  "explain": "Vận mẫu là üe.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-385",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：月 üe → ___",
+  "answer": [
+   "yue"
+  ],
+  "explain": "Không thanh mẫu: ü viết yu.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-386",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：优 iou → ___",
+  "answer": [
+   "you"
+  ],
+  "explain": "Không thanh mẫu: i đổi thành y.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-387",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：论 luen → ___",
+  "answer": [
+   "lun"
+  ],
+  "explain": "uen có thanh mẫu viết un.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-388",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：归 guei → ___",
+  "answer": [
+   "gui"
+  ],
+  "explain": "uei có thanh mẫu viết ui.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-389",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：牛 niou → ___",
+  "answer": [
+   "niu"
+  ],
+  "explain": "iou có thanh mẫu viết iu.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-390",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：因 in → ___",
+  "answer": [
+   "yin"
+  ],
+  "explain": "i là 韵腹 nên thêm y.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-391",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：五 u → ___",
+  "answer": [
+   "wu"
+  ],
+  "explain": "u là 韵腹 nên thêm w.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-392",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：女 nu → ___",
+  "answer": [
+   "nü",
+   "nv"
+  ],
+  "explain": "Sau n, l phải giữ hai chấm.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-393",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：去 qü → ___",
+  "answer": [
+   "qu"
+  ],
+  "explain": "Sau j q x bỏ hai chấm.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-394",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：送 siong → ___",
+  "answer": [
+   "song"
+  ],
+  "explain": "s không ghép với 撮口呼.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-395",
+  "topic": "音节和拼写",
+  "type": "fill",
+  "question": "改正拼写（不用写声调）：外 uai → ___",
+  "answer": [
+   "wai"
+  ],
+  "explain": "u là 韵头 nên đổi thành w.",
+  "source": "Trang 99"
+ },
+ {
+  "id": "na-396",
+  "topic": "音变",
+  "type": "classify",
+  "question": "判断“一”的实际读音。",
+  "options": [
+   "55",
+   "35",
+   "51",
+   "轻声"
+  ],
+  "items": [
+   {
+    "text": "一共",
+    "answer": "35"
+   },
+   {
+    "text": "一天",
+    "answer": "51"
+   },
+   {
+    "text": "统一",
+    "answer": "55"
+   },
+   {
+    "text": "看一看",
+    "answer": "轻声"
+   },
+   {
+    "text": "一起",
+    "answer": "51"
+   },
+   {
+    "text": "十一",
+    "answer": "55"
+   }
+  ],
+  "explain": "Trước 去声: 35; trước 阴/阳/上: 51; cuối từ, số thứ tự: 55; giữa động từ lặp: nhẹ.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-397",
+  "topic": "音变",
+  "type": "classify",
+  "question": "判断加引号的上声字的实际调值。",
+  "options": [
+   "35",
+   "21",
+   "214"
+  ],
+  "items": [
+   {
+    "text": "“雨”伞",
+    "answer": "35"
+   },
+   {
+    "text": "“北”京",
+    "answer": "21"
+   },
+   {
+    "text": "“语”言",
+    "answer": "21"
+   },
+   {
+    "text": "很“好”",
+    "answer": "214"
+   },
+   {
+    "text": "“土”地",
+    "answer": "21"
+   },
+   {
+    "text": "“领”导",
+    "answer": "35"
+   }
+  ],
+  "explain": "Trước 上声: 35; trước 非上声: 21; cuối câu: 214.",
+  "source": "Trang 103"
+ },
+ {
+  "id": "na-398",
+  "topic": "音变",
+  "type": "classify",
+  "question": "判断“啊”的实际读音。",
+  "options": [
+   "ya",
+   "wa",
+   "na",
+   "nga"
+  ],
+  "items": [
+   {
+    "text": "你啊",
+    "answer": "ya"
+   },
+   {
+    "text": "走啊",
+    "answer": "wa"
+   },
+   {
+    "text": "看啊",
+    "answer": "na"
+   },
+   {
+    "text": "唱啊",
+    "answer": "nga"
+   },
+   {
+    "text": "鱼啊",
+    "answer": "ya"
+   },
+   {
+    "text": "人啊",
+    "answer": "na"
+   }
+  ],
+  "explain": "Theo âm cuối của chữ trước: i ü a o e ê → ya; u → wa; n → na; ng → nga.",
+  "source": "Trang 110"
+ },
+ {
+  "id": "na-399",
+  "topic": "声调",
+  "type": "classify",
+  "question": "判断下列字的调类。",
+  "options": [
+   "阴平",
+   "阳平",
+   "上声",
+   "去声"
+  ],
+  "items": [
+   {
+    "text": "飞",
+    "answer": "阴平"
+   },
+   {
+    "text": "来",
+    "answer": "阳平"
+   },
+   {
+    "text": "友",
+    "answer": "上声"
+   },
+   {
+    "text": "建",
+    "answer": "去声"
+   },
+   {
+    "text": "空（天空）",
+    "answer": "阴平"
+   },
+   {
+    "text": "从",
+    "answer": "阳平"
+   },
+   {
+    "text": "勇",
+    "answer": "上声"
+   }
+  ],
+  "explain": "55 / 35 / 214 / 51.",
+  "source": "Trang 85"
+ },
+ {
+  "id": "na-400",
+  "topic": "音位",
+  "type": "classify",
+  "question": "/a/ 在下列字中是哪个变体？",
+  "options": [
+   "[a]",
+   "[A]",
+   "[ɑ]",
+   "[ɛ]"
+  ],
+  "items": [
+   {
+    "text": "安",
+    "answer": "[a]"
+   },
+   {
+    "text": "烟",
+    "answer": "[ɛ]"
+   },
+   {
+    "text": "花",
+    "answer": "[A]"
+   },
+   {
+    "text": "昂",
+    "answer": "[ɑ]"
+   },
+   {
+    "text": "爱",
+    "answer": "[a]"
+   },
+   {
+    "text": "高",
+    "answer": "[ɑ]"
+   },
+   {
+    "text": "家",
+    "answer": "[A]"
+   }
+  ],
+  "explain": "[a] trước i, n; [ɑ] trước u, ng; [ɛ] giữa i và n; [A] khi không có 韵尾.",
+  "source": "Trang 116"
+ },
+ {
+  "id": "na-401",
+  "topic": "语调",
+  "type": "classify",
+  "question": "判断句调类型。",
+  "options": [
+   "升调",
+   "降调",
+   "曲调"
+  ],
+  "items": [
+   {
+    "text": "他真的来了吗？（疑问）",
+    "answer": "升调"
+   },
+   {
+    "text": "我们一定要成功。（陈述）",
+    "answer": "降调"
+   },
+   {
+    "text": "这儿多美啊！（感叹）",
+    "answer": "降调"
+   },
+   {
+    "text": "哎呀，你可真聪明啊！（讽刺）",
+    "answer": "曲调"
+   }
+  ],
+  "explain": "升: hỏi; 降: trần thuật, cảm thán, thỉnh cầu; 曲: châm biếm; còn 平调: trang nghiêm, lạnh nhạt.",
+  "source": "Trang 127"
+ },
+ {
+  "id": "na-402",
+  "topic": "方音辨正",
+  "type": "classify",
+  "question": "下列词语读混了，指出问题的类型。",
+  "options": [
+   "n、l 不分",
+   "平翘舌不分",
+   "前后鼻音不分",
+   "f、h 不分",
+   "i、ü 不分"
+  ],
+  "items": [
+   {
+    "text": "女客—旅客",
+    "answer": "n、l 不分"
+   },
+   {
+    "text": "主力—阻力",
+    "answer": "平翘舌不分"
+   },
+   {
+    "text": "分化—风化",
+    "answer": "前后鼻音不分"
+   },
+   {
+    "text": "废话—会话",
+    "answer": "f、h 不分"
+   },
+   {
+    "text": "里程—旅程",
+    "answer": "i、ü 不分"
+   }
+  ],
+  "explain": "Xem hai từ khác nhau ở thanh mẫu hay vận mẫu nào.",
+  "source": "Trang 82"
+ },
+ {
+  "id": "na-403",
+  "topic": "语音的性质",
+  "type": "term",
+  "question": "名词解释：语音",
+  "answer": "人类发音器官发出的、表达一定意义的声音，是语言的物质外壳。",
+  "source": "Trang 35"
+ },
+ {
+  "id": "na-404",
+  "topic": "语音的性质",
+  "type": "term",
+  "question": "名词解释：音色",
+  "answer": "声音的特色，是一个声音区别于其他声音的根本特点，又叫音质。它取决于音波的波形；造成不同音色的条件是发音体、发音方法、共鸣器形状。",
+  "source": "Trang 36"
+ },
+ {
+  "id": "na-405",
+  "topic": "语音的性质",
+  "type": "term",
+  "question": "名词解释：音高",
+  "answer": "声音的高低，取决于发音体振动的快慢，即频率。汉语的声调主要由音高构成。",
+  "source": "Trang 36"
+ },
+ {
+  "id": "na-406",
+  "topic": "语音单位",
+  "type": "term",
+  "question": "名词解释：音素",
+  "answer": "从音色角度划分出来的最小的语音单位。例如“爸 bà”有 b、a 两个音素。",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-407",
+  "topic": "语音单位",
+  "type": "term",
+  "question": "名词解释：音位",
+  "answer": "一个语音系统中能够区别意义的最小语音单位，按语音的社会属性划分。例如普通话的 /p/ 和 /pʻ/。",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-408",
+  "topic": "语音单位",
+  "type": "term",
+  "question": "名词解释：元音",
+  "answer": "气流振动声带，经过咽头、口腔不受阻碍而形成的音素。例如 a、i、u。",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-409",
+  "topic": "语音单位",
+  "type": "term",
+  "question": "名词解释：辅音",
+  "answer": "气流经过口腔或咽头时受到阻碍而形成的音素。例如 b、f、sh。",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-410",
+  "topic": "语音单位",
+  "type": "term",
+  "question": "名词解释：音节",
+  "answer": "由音素构成的语音片断，是听话时自然感到的最小的语音单位。汉语一般一个汉字一个音节，儿化例外。",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-411",
+  "topic": "语音单位",
+  "type": "term",
+  "question": "名词解释：声母",
+  "answer": "音节前段的部分，主要由辅音构成；没有辅音时叫零声母。例如“好 hǎo”的 h。",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-412",
+  "topic": "语音单位",
+  "type": "term",
+  "question": "名词解释：韵母",
+  "answer": "音节后段、声母后面的部分，由元音或元音加鼻辅音构成。例如“海 hǎi”的 ai。",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-413",
+  "topic": "记音和拼音方案",
+  "type": "term",
+  "question": "名词解释：反切",
+  "answer": "用两个汉字给另一个汉字注音的方法：上字与被注字声母相同，下字与被注字韵母和声调相同。例如“鲁，郎古切”。",
+  "source": "Trang 42"
+ },
+ {
+  "id": "na-414",
+  "topic": "记音和拼音方案",
+  "type": "term",
+  "question": "名词解释：国际音标",
+  "answer": "国际语音学会 1888 年制订的记音符号，原则是一个符号一个音素、一个音素一个符号。",
+  "source": "Trang 43"
+ },
+ {
+  "id": "na-415",
+  "topic": "声母和辅音",
+  "type": "term",
+  "question": "名词解释：发音部位",
+  "answer": "发辅音时，气流受到阻碍的位置。普通话辅音按发音部位分为双唇、唇齿、舌尖前、舌尖中、舌尖后、舌面前、舌面后七类。",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-416",
+  "topic": "声母和辅音",
+  "type": "term",
+  "question": "名词解释：发音方法",
+  "answer": "发音时喉头、口腔和鼻腔节制气流的方式和状况，包括阻碍的方式、声带是否振动、气流的强弱。",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-417",
+  "topic": "声母和辅音",
+  "type": "term",
+  "question": "名词解释：零声母",
+  "answer": "音节开头没有辅音声母的情况。例如“爱 ài”“文 wén”“月 yuè”。",
+  "source": "Trang 51"
+ },
+ {
+  "id": "na-418",
+  "topic": "声母和辅音",
+  "type": "term",
+  "question": "名词解释：塞擦音",
+  "answer": "发音部位先闭塞，气流冲开一条窄缝，再从窄缝中挤出，摩擦成声；先破裂后摩擦，是一个辅音。例如 z、zh、j。",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-419",
+  "topic": "韵母和元音",
+  "type": "term",
+  "question": "名词解释：复元音",
+  "answer": "发音时舌位、唇形都有变化的元音，由一个元音快速滑向另一个元音，中间没有明显界限。例如 ai、uo、iao。",
+  "source": "Trang 69"
+ },
+ {
+  "id": "na-420",
+  "topic": "韵母结构和四呼",
+  "type": "term",
+  "question": "名词解释：四呼",
+  "answer": "按韵母开头元音的发音口形分的类：开口呼、齐齿呼、合口呼、撮口呼。",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-421",
+  "topic": "韵母结构和四呼",
+  "type": "term",
+  "question": "名词解释：韵腹",
+  "answer": "韵母的主干，发音最清晰响亮，又叫主要元音，是韵母中不可缺少的部分。",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-422",
+  "topic": "韵母结构和四呼",
+  "type": "term",
+  "question": "名词解释：韵头",
+  "answer": "韵腹前面的 i、u、ü，发音轻而短，介于声母和韵腹之间，又叫介音。",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-423",
+  "topic": "押韵",
+  "type": "term",
+  "question": "名词解释：押韵",
+  "answer": "韵文中在某些句子的末尾用同“韵”的字，要求韵腹和韵尾相同（或相近），韵头可以不同。",
+  "source": "Trang 74"
+ },
+ {
+  "id": "na-424",
+  "topic": "声调",
+  "type": "term",
+  "question": "名词解释：调值",
+  "answer": "声调的实际读音，即音节高低升降的变化形式，由相对音高决定。普通话有 55、35、214、51。",
+  "source": "Trang 84"
+ },
+ {
+  "id": "na-425",
+  "topic": "声调",
+  "type": "term",
+  "question": "名词解释：调类",
+  "answer": "声调的种类，把调值相同的字归在一起建立的类。普通话有阴平、阳平、上声、去声。",
+  "source": "Trang 84"
+ },
+ {
+  "id": "na-426",
+  "topic": "音变",
+  "type": "term",
+  "question": "名词解释：轻声",
+  "answer": "四声在一定条件下变成的又轻又短的调子，不是独立的第五声。例如“桌子”的“子”。",
+  "source": "Trang 105"
+ },
+ {
+  "id": "na-427",
+  "topic": "音变",
+  "type": "term",
+  "question": "名词解释：儿化",
+  "answer": "一个音节的韵母带上卷舌色彩的音变现象，“儿”不自成音节。例如“花儿 huār”。",
+  "source": "Trang 108"
+ },
+ {
+  "id": "na-428",
+  "topic": "音变",
+  "type": "term",
+  "question": "名词解释：变调",
+  "answer": "音节连读时声调发生的变化。例如“水果”的“水”由 214 变成 35。",
+  "source": "Trang 103"
+ },
+ {
+  "id": "na-429",
+  "topic": "音位",
+  "type": "term",
+  "question": "名词解释：音位变体",
+  "answer": "同一音位在不同语音环境中的具体表现形式，分条件变体和自由变体。例如 /a/ 有 [a]、[A]、[ɑ]、[ɛ]。",
+  "source": "Trang 116"
+ },
+ {
+  "id": "na-430",
+  "topic": "语调",
+  "type": "term",
+  "question": "名词解释：句调",
+  "answer": "整句话声音高低升降的格式，贯串全句，在句末音节上最明显，分升、降、平、曲四种。",
+  "source": "Trang 126"
+ },
+ {
+  "id": "na-431",
+  "topic": "语音的性质",
+  "type": "short",
+  "question": "为什么说社会属性是语音的本质属性？",
+  "answer": "1. 用什么声音表示什么意义是社会约定俗成的，二者没有必然联系。\n2. 同一意义在不同语言里用不同的语音，同一语音可以表示不同的意义。\n3. 不同语言有不同的语音系统，同样的音在不同系统里作用不同（汉语送气与不送气区别意义，英语不区别）。",
+  "source": "Trang 39"
+ },
+ {
+  "id": "na-432",
+  "topic": "语音的性质",
+  "type": "short",
+  "question": "造成音色不同的条件有哪些？各举一例。",
+  "answer": "1. 发音体不同：胡琴和口琴。\n2. 发音方法不同：塞音 t 和擦音 s。\n3. 共鸣器形状不同：元音 a 和 i。",
+  "source": "Trang 37"
+ },
+ {
+  "id": "na-433",
+  "topic": "语音单位",
+  "type": "short",
+  "question": "元音和辅音有哪些主要区别？",
+  "answer": "1. 受阻与否：辅音受阻碍，元音不受阻碍（最主要）。\n2. 紧张度：辅音成阻部位特别紧张，元音各部位均衡紧张。\n3. 气流：辅音较强，元音较弱。\n4. 响亮度：辅音一般不响亮，元音响亮。",
+  "source": "Trang 40"
+ },
+ {
+  "id": "na-434",
+  "topic": "语音单位",
+  "type": "short",
+  "question": "音素和音位有什么区别？",
+  "answer": "音素从音色角度划分，属于自然的语音单位；音位从社会属性（辨义功能）角度划分。\n一个音位可以包括几个音素，如 /a/ 包括 [a]、[A]、[ɑ]、[ɛ]。",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-435",
+  "topic": "语音单位",
+  "type": "short",
+  "question": "声母和辅音、韵母和元音有什么不同？",
+  "answer": "声母由辅音充当，但辅音不都作声母：ng 只作韵尾，n 既作声母又作韵尾；还有零声母。\n韵母不等于元音：韵母可以是单元音、复元音，也可以是元音加鼻辅音。",
+  "source": "Trang 41"
+ },
+ {
+  "id": "na-436",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "普通话辅音按发音部位分为哪几类？各有哪些？",
+  "answer": "双唇 b p m；唇齿 f；舌尖前 z c s；舌尖中 d t n l；舌尖后 zh ch sh r；舌面前 j q x；舌面后 g k h ng。",
+  "source": "Trang 49"
+ },
+ {
+  "id": "na-437",
+  "topic": "声母和辅音",
+  "type": "short",
+  "question": "普通话辅音的发音方法从哪几方面分类？",
+  "answer": "1. 阻碍方式：塞音、擦音、塞擦音、鼻音、边音。\n2. 声带是否振动：清音、浊音（m n l r ng）。\n3. 气流强弱：送气（p t k q ch c）、不送气（b d g j zh z）。",
+  "source": "Trang 50"
+ },
+ {
+  "id": "na-438",
+  "topic": "韵母和元音",
+  "type": "short",
+  "question": "描写单元音要从哪几方面说明？以 i、u、ü 为例。",
+  "answer": "舌位的高低、舌位的前后、唇形的圆展。\ni：前、高、不圆唇；u：后、高、圆唇；ü：前、高、圆唇。",
+  "source": "Trang 66"
+ },
+ {
+  "id": "na-439",
+  "topic": "韵母和元音",
+  "type": "short",
+  "question": "普通话的复元音韵母分哪几类？各有哪些？",
+  "answer": "前响：ai ei ao ou；后响：ia ie ua uo üe；中响：iao iou uai uei。共 13 个。",
+  "source": "Trang 69"
+ },
+ {
+  "id": "na-440",
+  "topic": "韵母结构和四呼",
+  "type": "short",
+  "question": "为什么 ong 归合口呼、iong 归撮口呼？",
+  "answer": "四呼按实际读音分。ong 实际读 [uŋ]，开头是 u；iong 实际读 [yŋ]，开头是 ü。\n拼写成 ong、iong 是为了字形清晰，避免手写相混。",
+  "source": "Trang 71"
+ },
+ {
+  "id": "na-441",
+  "topic": "韵母结构和四呼",
+  "type": "short",
+  "question": "分析韵母结构时要注意什么？以“修、桂、好、五”为例。",
+  "answer": "按实际读音分析，补出省写的韵腹，不把隔音字母当韵头。\n修 iou：i-o-u；桂 uei：u-e-i；好 ao：韵尾是 u；五 wǔ：只有韵腹 u。",
+  "source": "Trang 73"
+ },
+ {
+  "id": "na-442",
+  "topic": "押韵",
+  "type": "short",
+  "question": "“山、生、深”能押韵吗？为什么？",
+  "answer": "不能。韵母分别是 an、eng、en，韵腹和韵尾不完全相同，不属于同一个韵。",
+  "explain": "en và eng khác 韵尾; an khác 韵腹.",
+  "source": "Trang 74"
+ },
+ {
+  "id": "na-443",
+  "topic": "方音辨正",
+  "type": "short",
+  "question": "把“牛奶”读成“刘来”是什么问题？怎样纠正？",
+  "answer": "性质：鼻音 n 和边音 l 不分，发音部位相同，发音方法混淆。\n纠正：发 n 时软腭下降，气流从鼻腔出来；发 l 时软腭上升，气流从舌头两边出来。可用捏鼻孔的办法检验，再用偏旁类推记字。",
+  "source": "Trang 54"
+ },
+ {
+  "id": "na-444",
+  "topic": "方音辨正",
+  "type": "short",
+  "question": "把“诗人”读成“私人”是什么问题？怎样纠正？",
+  "answer": "性质：舌尖后音 sh 和舌尖前音 s 不分（平翘舌不分），发音部位混淆。\n纠正：发 sh 时舌尖翘起，接近硬腭前部；发 s 时舌尖平放，抵住下齿背。再用声旁类推、声韵配合规律记字。",
+  "source": "Trang 54"
+ },
+ {
+  "id": "na-445",
+  "topic": "方音辨正",
+  "type": "short",
+  "question": "吴方言“陪、倍、备、鼻”都读浊塞音 [b]，在普通话里怎样读？规律是什么？",
+  "answer": "陪读 p（送气），倍、备、鼻读 b（不送气）。\n规律：古浊塞音、塞擦音声母字，平声送气，仄声不送气。",
+  "source": "Trang 55"
+ },
+ {
+  "id": "na-446",
+  "topic": "方音辨正",
+  "type": "short",
+  "question": "怎样分辨前鼻音韵尾 n 和后鼻音韵尾 ng？",
+  "answer": "n：舌尖抵住上齿龈；ng：舌面后部抵住软腭。两者除阻时都不发音。\n先分别练习，再对比练习（人民—人名），并用偏旁类推记字。",
+  "source": "Trang 76"
+ },
+ {
+  "id": "na-447",
+  "topic": "声调",
+  "type": "short",
+  "question": "调值和调类有什么不同？",
+  "answer": "调值是声调的实际读音，如 55、35、214、51；调类是声调的种类，如阴平、阳平、上声、去声。\n不同方言调类可以相同而调值不同。",
+  "source": "Trang 84"
+ },
+ {
+  "id": "na-448",
+  "topic": "声调",
+  "type": "short",
+  "question": "为什么说声调的音高是相对音高？",
+  "answer": "不同性别、年龄的人绝对音高不同，但同一声调升降的幅度大体相同，能区别意义的是这种相对的高低变化。",
+  "source": "Trang 84"
+ },
+ {
+  "id": "na-449",
+  "topic": "音节和拼写",
+  "type": "short",
+  "question": "普通话音节结构有哪些特点？",
+  "answer": "1. 最多四个音素，最少一个。\n2. 元音占优势，可以有三个元音连续出现。\n3. 可以没有辅音，没有两个辅音相连，辅音韵尾只有 n、ng。\n4. 都有声调和韵腹，可以没有辅音声母、韵头和韵尾。",
+  "source": "Trang 94"
+ },
+ {
+  "id": "na-450",
+  "topic": "音节和拼写",
+  "type": "short",
+  "question": "普通话声韵拼合的主要规律是什么？",
+  "answer": "1. b p m、d t 能拼开口、齐齿、合口呼，不拼撮口呼；b p m 拼合口呼只限 u。\n2. f、g k h、zh ch sh r、z c s 只拼开口呼、合口呼；f 拼合口呼只限 u。\n3. j q x 只拼齐齿呼、撮口呼。\n4. n、l 和零声母四呼都有。",
+  "source": "Trang 96"
+ },
+ {
+  "id": "na-451",
+  "topic": "音变",
+  "type": "short",
+  "question": "上声的变调规律是什么？",
+  "answer": "1. 上声+上声：前一个读 35（水果）。\n2. 上声+非上声：读 21（首都、祖国、土地）。\n3. 三个上声：双单格 35+35+214（展览馆），单双格 21+35+214（纸老虎）。",
+  "source": "Trang 103"
+ },
+ {
+  "id": "na-452",
+  "topic": "音变",
+  "type": "short",
+  "question": "“一”和“不”的变调规律是什么？",
+  "answer": "1. 单念、在词句末尾、序数：一读 55，不读 51。\n2. 在去声前都读 35（一定、不怕）。\n3. 在非去声前：一读 51（一天、一年），不仍读 51。\n4. 夹在词语中间读轻声（想一想、好不好）。",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-453",
+  "topic": "音变",
+  "type": "short",
+  "question": "轻声有什么作用？儿化有什么作用？",
+  "answer": "轻声：区别词义（孙子）、区分词性（大意），增强节奏感。\n儿化：区别词义（眼—眼儿）、区分词性（画—画儿）、表示细小或亲切喜爱的感情。",
+  "source": "Trang 107"
+ },
+ {
+  "id": "na-454",
+  "topic": "音位",
+  "type": "short",
+  "question": "归纳音位的标准有哪些？",
+  "answer": "1. 辨义功能：能区别意义的归为不同音位。\n2. 互补分布：出现环境互相补充、不对立的可归为一个音位。\n3. 音感差异：本地人听起来是否相近。",
+  "source": "Trang 117"
+ }
+]
