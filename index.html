@@ -54,6 +54,7 @@
   .counts { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; }
   .counts label { font-size:.875rem; color:var(--mute); display:flex; flex-direction:column; justify-content:space-between; }
   .counts input { color:var(--ink); font-size:1rem; }
+  #clear-topics { margin-top:8px; }
   #make { width:100%; margin-top:14px; }
   .opts { display:grid; gap:8px; }
   .opts.bank { display:flex; flex-wrap:wrap; }
@@ -123,7 +124,8 @@
   <section id="setup" aria-labelledby="setup-title">
     <h2 id="setup-title">Tạo đề</h2>
     <fieldset><legend>Đề nhanh</legend><div id="presets" class="row"></div></fieldset>
-    <fieldset><legend>Chủ điểm <span id="topics-hint" class="hint">(không chọn = lấy tất cả)</span></legend><div id="topics" class="row"></div></fieldset>
+    <fieldset><legend>Chủ điểm <span id="topics-hint" class="hint">(không chọn = lấy tất cả)</span></legend><div id="topics" class="row"></div>
+      <button type="button" id="clear-topics">Bỏ chọn tất cả</button></fieldset>
     <fieldset>
       <legend>Số câu mỗi dạng</legend>
       <div class="counts">
@@ -248,7 +250,7 @@ function renderLibrary() {
     ...topics.map(t => el("label", { className: "pick" }, el("input", { type: "checkbox", value: t, checked: checked.has(t) }), t)),
     ...(topics.length ? [] : [el("p", { className: "meta", textContent: "Chưa có câu nào. Mở “Thư viện đề” bên dưới để nạp file." })])
   );
-  $("topics-hint").hidden = !topics.length;
+  $("topics-hint").hidden = $("clear-topics").hidden = !topics.length;
   $("make").disabled = !library.length;
   if (!library.length) $("lib").open = true;
 }
@@ -287,6 +289,8 @@ function renderHistory() {
   }));
   $("history").replaceChildren(...rows.reverse());
 }
+
+$("clear-topics").onclick = () => document.querySelectorAll("#topics input").forEach(i => i.checked = false);
 
 $("clear-history").onclick = () => {
   if (!confirm("Xóa toàn bộ lịch sử điểm?")) return;

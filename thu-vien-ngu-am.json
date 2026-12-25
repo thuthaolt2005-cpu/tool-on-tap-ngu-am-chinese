@@ -1206,7 +1206,7 @@
   "id": "na-053",
   "topic": "声母和辅音",
   "type": "mcq",
-  "question": "找出与其他声母不同类的一个：d t n z",
+  "question": "从发音部位看，找出与其他声母不同类的一个：d t n z",
   "options": [
    "d",
    "n",
@@ -1266,7 +1266,7 @@
   "id": "na-057",
   "topic": "声母和辅音",
   "type": "mcq",
-  "question": "找出与其他声母不同类的一个：b p m f",
+  "question": "从发音部位看，找出与其他声母不同类的一个：b p m f",
   "options": [
    "b",
    "f",
@@ -1420,10 +1420,10 @@
    "[b]",
    "[m]",
    "[p]",
-   "[pʻ]"
+   "[pʰ]"
   ],
   "answer": "[p]",
-  "explain": "b = [p]. Dấu ʻ là bật hơi.",
+  "explain": "b = [p]. Dấu ʰ là bật hơi.",
   "source": "Trang 48"
  },
  {
@@ -1435,10 +1435,10 @@
    "[ts]",
    "[tɕ]",
    "[tʂ]",
-   "[tʂʻ]"
+   "[tʂʰ]"
   ],
   "answer": "[tʂ]",
-  "explain": "zh = [tʂ]. Dấu ʻ là bật hơi.",
+  "explain": "zh = [tʂ]. Dấu ʰ là bật hơi.",
   "source": "Trang 48"
  },
  {
@@ -1453,7 +1453,7 @@
    "[ʐ]"
   ],
   "answer": "[ʂ]",
-  "explain": "sh = [ʂ]. Dấu ʻ là bật hơi.",
+  "explain": "sh = [ʂ]. Dấu ʰ là bật hơi.",
   "source": "Trang 48"
  },
  {
@@ -1468,7 +1468,7 @@
    "[ʐ]"
   ],
   "answer": "[ʐ]",
-  "explain": "r = [ʐ]. Dấu ʻ là bật hơi.",
+  "explain": "r = [ʐ]. Dấu ʰ là bật hơi.",
   "source": "Trang 48"
  },
  {
@@ -1479,11 +1479,11 @@
   "options": [
    "[ts]",
    "[tɕ]",
-   "[tɕʻ]",
+   "[tɕʰ]",
    "[tʂ]"
   ],
   "answer": "[tɕ]",
-  "explain": "j = [tɕ]. Dấu ʻ là bật hơi.",
+  "explain": "j = [tɕ]. Dấu ʰ là bật hơi.",
   "source": "Trang 48"
  },
  {
@@ -1492,13 +1492,13 @@
   "type": "mcq",
   "question": "汉语拼音 q 的国际音标是___。",
   "options": [
-   "[tsʻ]",
+   "[tsʰ]",
    "[tɕ]",
-   "[tɕʻ]",
-   "[tʂʻ]"
+   "[tɕʰ]",
+   "[tʂʰ]"
   ],
-  "answer": "[tɕʻ]",
-  "explain": "q = [tɕʻ]. Dấu ʻ là bật hơi.",
+  "answer": "[tɕʰ]",
+  "explain": "q = [tɕʰ]. Dấu ʰ là bật hơi.",
   "source": "Trang 48"
  },
  {
@@ -1513,7 +1513,7 @@
    "[ʂ]"
   ],
   "answer": "[ɕ]",
-  "explain": "x = [ɕ]. Dấu ʻ là bật hơi.",
+  "explain": "x = [ɕ]. Dấu ʰ là bật hơi.",
   "source": "Trang 48"
  },
  {
@@ -1528,7 +1528,7 @@
    "[ɕ]"
   ],
   "answer": "[x]",
-  "explain": "h = [x]. Dấu ʻ là bật hơi.",
+  "explain": "h = [x]. Dấu ʰ là bật hơi.",
   "source": "Trang 48"
  },
  {
@@ -1539,11 +1539,11 @@
   "options": [
    "[s]",
    "[ts]",
-   "[tsʻ]",
-   "[tʂʻ]"
+   "[tsʰ]",
+   "[tʂʰ]"
   ],
-  "answer": "[tsʻ]",
-  "explain": "c = [tsʻ]. Dấu ʻ là bật hơi.",
+  "answer": "[tsʰ]",
+  "explain": "c = [tsʰ]. Dấu ʰ là bật hơi.",
   "source": "Trang 48"
  },
  {
@@ -1558,7 +1558,7 @@
    "[ŋ]"
   ],
   "answer": "[ŋ]",
-  "explain": "ng = [ŋ]. Dấu ʻ là bật hơi.",
+  "explain": "ng = [ŋ]. Dấu ʰ là bật hơi.",
   "source": "Trang 48"
  },
  {
@@ -3440,7 +3440,7 @@
    "u"
   ],
   "answer": "i",
-  "explain": "Vận mẫu thực tế là ing. y chỉ là chữ cách âm, 韵腹 là i.",
+  "explain": "Vận mẫu ing: 韵腹 là i, 韵尾 là ng, không có 韵头.",
   "source": "Trang 73"
  },
  {
@@ -3620,7 +3620,7 @@
    "齐齿呼"
   ],
   "answer": "撮口呼",
-  "explain": "Vận mẫu ü. y chỉ là chữ cách âm, 韵腹 là ü.",
+  "explain": "Vận mẫu ü. Sau j, q, x, chữ ü bỏ hai chấm nên viết là u.",
   "source": "Trang 71"
  },
  {
@@ -3635,7 +3635,7 @@
    "齐齿呼"
   ],
   "answer": "合口呼",
-  "explain": "Vận mẫu uen. un là viết tắt của uen, 韵腹 là e.",
+  "explain": "Vận mẫu uen. Không có thanh mẫu phụ âm nên u viết thành w.",
   "source": "Trang 71"
  },
  {
@@ -3680,7 +3680,7 @@
    "齐齿呼"
   ],
   "answer": "齐齿呼",
-  "explain": "Vận mẫu iou. iu là viết tắt của iou, 韵腹 là o.",
+  "explain": "Vận mẫu iou. Không có thanh mẫu phụ âm nên i viết thành y.",
   "source": "Trang 71"
  },
  {
@@ -3695,7 +3695,7 @@
    "齐齿呼"
   ],
   "answer": "撮口呼",
-  "explain": "Vận mẫu ü. y chỉ là chữ cách âm, 韵腹 là ü.",
+  "explain": "Vận mẫu ü. Sau j, q, x, chữ ü bỏ hai chấm nên viết là u.",
   "source": "Trang 71"
  },
  {
@@ -4530,7 +4530,7 @@
   "id": "na-235",
   "topic": "音变",
   "type": "tf",
-  "question": "“不”只在去声前变调，读 35。",
+  "question": "“不”在去声前变读 35。",
   "answer": "对",
   "explain": "Ví dụ 不怕, 不看.",
   "source": "Trang 104"
@@ -4641,7 +4641,7 @@
   "id": "na-246",
   "topic": "语音的性质",
   "type": "mcq",
-  "question": "塞音 t 和擦音 s 音色不同，主要因为___不同。",
+  "question": "塞音 g 和擦音 h 音色不同，主要因为___不同。",
   "options": [
    "发音体",
    "发音方法",
@@ -5786,10 +5786,10 @@
    "21+35+214",
    "214+35+214",
    "35+21+214",
-   "35+35+214"
+   "35+214+214"
   ],
   "answer": "21+35+214",
-  "explain": "纸｜老虎.",
+  "explain": "纸｜老虎. Nếu không gây hiểu nhầm thì đọc 35+35+214 cũng được.",
   "source": "Trang 104"
  },
  {
@@ -5939,7 +5939,7 @@
    "送气与不送气"
   ],
   "answer": "送气与不送气",
-  "explain": "/t/ và /tʻ/.",
+  "explain": "/t/ và /tʰ/.",
   "source": "Trang 117"
  },
  {
@@ -6316,7 +6316,8 @@
   "type": "concept",
   "question": "韵头又叫___。",
   "answer": [
-   "介音"
+   "介音",
+   "介母"
   ],
   "explain": "Nằm giữa thanh mẫu và 韵腹.",
   "source": "Trang 73"
@@ -7000,7 +7001,7 @@
   "topic": "语音单位",
   "type": "term",
   "question": "名词解释：音位",
-  "answer": "一个语音系统中能够区别意义的最小语音单位，按语音的社会属性划分。例如普通话的 /p/ 和 /pʻ/。",
+  "answer": "一个语音系统中能够区别意义的最小语音单位，按语音的社会属性划分。例如普通话的 /p/ 和 /pʰ/。",
   "source": "Trang 41"
  },
  {
@@ -7200,7 +7201,7 @@
   "topic": "语音的性质",
   "type": "short",
   "question": "造成音色不同的条件有哪些？各举一例。",
-  "answer": "1. 发音体不同：胡琴和口琴。\n2. 发音方法不同：塞音 t 和擦音 s。\n3. 共鸣器形状不同：元音 a 和 i。",
+  "answer": "1. 发音体不同：胡琴和口琴。\n2. 发音方法不同：塞音 g 和擦音 h。\n3. 共鸣器形状不同：元音 a 和 i。",
   "source": "Trang 37"
  },
  {
@@ -7353,7 +7354,7 @@
   "topic": "音变",
   "type": "short",
   "question": "上声的变调规律是什么？",
-  "answer": "1. 上声+上声：前一个读 35（水果）。\n2. 上声+非上声：读 21（首都、祖国、土地）。\n3. 三个上声：双单格 35+35+214（展览馆），单双格 21+35+214（纸老虎）。",
+  "answer": "1. 上声+上声：前一个读 35（水果）。\n2. 上声+非上声：读 21（首都、祖国、土地）。\n3. 三个上声：双单格 35+35+214（展览馆），单双格 21+35+214（纸老虎）。不产生歧义时，单双格也可以读 35+35+214。",
   "source": "Trang 103"
  },
  {
@@ -7361,7 +7362,7 @@
   "topic": "音变",
   "type": "short",
   "question": "“一”和“不”的变调规律是什么？",
-  "answer": "1. 单念、在词句末尾、序数：一读 55，不读 51。\n2. 在去声前都读 35（一定、不怕）。\n3. 在非去声前：一读 51（一天、一年），不仍读 51。\n4. 夹在词语中间读轻声（想一想、好不好）。",
+  "answer": "1. 单念、在词句末尾、序数：一读 55，不读 51。\n2. 在去声前都读 35（一定、不怕）。\n3. 在非去声前：一读 51（一天、一年），不仍读 51。\n4. 夹在相同的动词中间读轻声（想一想、来不来）。\n5. “不”在可能补语中读轻声（做不好、来不了）。",
   "source": "Trang 104"
  },
  {
@@ -7379,5 +7380,399 @@
   "question": "归纳音位的标准有哪些？",
   "answer": "1. 辨义功能：能区别意义的归为不同音位。\n2. 互补分布：出现环境互相补充、不对立的可归为一个音位。\n3. 音感差异：本地人听起来是否相近。",
   "source": "Trang 117"
+ },
+ {
+  "id": "na-455",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“是啊”中的“啊”实际读作___。",
+  "options": [
+   "ya（呀）",
+   "ra（啊）",
+   "[zA]（啊）",
+   "nga（啊）"
+  ],
+  "answer": "ra（啊）",
+  "explain": "Âm cuối là -i[ʅ].",
+  "source": "Trang 110"
+ },
+ {
+  "id": "na-456",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“孩子啊”中的“啊”实际读作___。",
+  "options": [
+   "ya（呀）",
+   "ra（啊）",
+   "[zA]（啊）",
+   "nga（啊）"
+  ],
+  "answer": "[zA]（啊）",
+  "explain": "Âm cuối là -i[ɿ].",
+  "source": "Trang 110"
+ },
+ {
+  "id": "na-457",
+  "topic": "音变",
+  "type": "tf",
+  "question": "“啊”在 -i[ʅ] 和 er 后面都读作 ya。",
+  "answer": "错",
+  "explain": "改正：“啊”在 -i[ʅ] 和 er 后面读作 ra，如“是啊、店小二啊”。",
+  "source": "Trang 110"
+ },
+ {
+  "id": "na-458",
+  "topic": "音变",
+  "type": "classify",
+  "question": "判断“啊”的实际读音。",
+  "options": [
+   "ya",
+   "wa",
+   "ra",
+   "[zA]"
+  ],
+  "items": [
+   {
+    "text": "老师啊",
+    "answer": "ra"
+   },
+   {
+    "text": "写字啊",
+    "answer": "[zA]"
+   },
+   {
+    "text": "谁啊",
+    "answer": "ya"
+   },
+   {
+    "text": "好啊",
+    "answer": "wa"
+   },
+   {
+    "text": "小二啊",
+    "answer": "ra"
+   },
+   {
+    "text": "几次啊",
+    "answer": "[zA]"
+   }
+  ],
+  "explain": "-i[ʅ], er → ra; -i[ɿ] → [zA]. 谁 kết thúc bằng i, 好 kết thúc bằng u.",
+  "source": "Trang 110"
+ },
+ {
+  "id": "na-459",
+  "topic": "音变",
+  "type": "short",
+  "question": "语气词“啊”的音变规律是什么？",
+  "answer": "看前一个字末尾的音素：\n1. i、ü、a、o、e、ê 后读 ya（鱼呀）。\n2. u 后读 wa（好哇，ao 的韵尾是 u）。\n3. n 后读 na（难哪）。\n4. ng 后读 nga（唱啊）。\n5. -i[ʅ]、er 后读 ra（是啊）。\n6. -i[ɿ] 后读 [zA]（孩子啊）。",
+  "source": "Trang 110"
+ },
+ {
+  "id": "na-460",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "下列儿化词中，只加卷舌动作、韵母不变的是___。",
+  "options": [
+   "小车儿",
+   "一块儿",
+   "背心儿",
+   "没准儿"
+  ],
+  "answer": "小车儿",
+  "explain": "Vận mẫu không có 韵尾 hoặc có 韵尾 u: chỉ thêm động tác cong lưỡi. Ba từ còn lại mất 韵尾 i, n.",
+  "source": "Trang 108"
+ },
+ {
+  "id": "na-461",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "韵母 i、ü 儿化时的变化是___。",
+  "options": [
+   "只加卷舌动作",
+   "加央元音 [ə]",
+   "变成央元音 [ə]",
+   "韵尾丢失，元音鼻化"
+  ],
+  "answer": "加央元音 [ə]",
+  "explain": "Ví dụ 小鸡儿, 有趣儿: giữ i, ü rồi thêm [ə].",
+  "source": "Trang 109"
+ },
+ {
+  "id": "na-462",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "舌尖元音韵母 -i[ɿ]、-i[ʅ] 儿化时的变化是___。",
+  "options": [
+   "只加卷舌动作",
+   "加央元音 [ə]",
+   "变成央元音 [ə]",
+   "韵尾丢失，元音鼻化"
+  ],
+  "answer": "变成央元音 [ə]",
+  "explain": "Ví dụ 瓜子儿, 树枝儿. Khác với i, ü là thêm [ə].",
+  "source": "Trang 109"
+ },
+ {
+  "id": "na-463",
+  "topic": "音变",
+  "type": "tf",
+  "question": "ng 韵尾的韵母儿化时，韵尾丢失，元音鼻化。",
+  "answer": "对",
+  "explain": "Ví dụ 帮忙儿 [mãr].",
+  "source": "Trang 109"
+ },
+ {
+  "id": "na-464",
+  "topic": "音变",
+  "type": "tf",
+  "question": "儿化音变对声母、韵头、韵腹、韵尾都有影响。",
+  "answer": "错",
+  "explain": "改正：儿化音变表现在韵尾、韵腹上，对韵头、声母无影响。",
+  "source": "Trang 109"
+ },
+ {
+  "id": "na-465",
+  "topic": "音变",
+  "type": "classify",
+  "question": "判断下列词儿化时韵母的变化。",
+  "options": [
+   "只加卷舌动作",
+   "韵尾丢失，元音不鼻化",
+   "加央元音",
+   "变成央元音",
+   "韵尾丢失，元音鼻化"
+  ],
+  "items": [
+   {
+    "text": "小鸟儿",
+    "answer": "只加卷舌动作"
+   },
+   {
+    "text": "一点儿",
+    "answer": "韵尾丢失，元音不鼻化"
+   },
+   {
+    "text": "小鸡儿",
+    "answer": "加央元音"
+   },
+   {
+    "text": "瓜子儿",
+    "answer": "变成央元音"
+   },
+   {
+    "text": "帮忙儿",
+    "answer": "韵尾丢失，元音鼻化"
+   },
+   {
+    "text": "有趣儿",
+    "answer": "加央元音"
+   },
+   {
+    "text": "树枝儿",
+    "answer": "变成央元音"
+   }
+  ],
+  "explain": "Nhìn âm cuối: không 韵尾 hoặc u; i, n; i, ü làm 韵腹; -i[ɿ], -i[ʅ]; ng.",
+  "source": "Trang 109"
+ },
+ {
+  "id": "na-466",
+  "topic": "音变",
+  "type": "short",
+  "question": "儿化音变的主要规律有哪些？",
+  "answer": "1. 无韵尾或 u 韵尾：只加卷舌动作（小车儿、小鸟儿）。\n2. i、n 韵尾：韵尾丢失，有的改变韵腹或增音（一块儿、一点儿）。\n3. 韵母 i、ü：加央元音 [ə]（小鸡儿、有趣儿）。\n4. -i[ɿ]、-i[ʅ]：变成央元音 [ə]（瓜子儿、树枝儿）。\n5. ng 韵尾：韵尾丢失，元音鼻化（帮忙儿、花瓶儿）。",
+  "source": "Trang 109"
+ },
+ {
+  "id": "na-467",
+  "topic": "音变",
+  "type": "tf",
+  "question": "“七、八”在去声前必须变读 35。",
+  "answer": "错",
+  "explain": "改正：“七、八”在去声前可以变 35，也可以不变，如“七岁、八块”。",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-468",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“七天”中“七”的实际调值是___。",
+  "options": [
+   "21",
+   "35",
+   "51",
+   "55"
+  ],
+  "answer": "55",
+  "explain": "七, 八 chỉ có thể đổi thành 35 khi đứng trước 去声.",
+  "source": "Trang 105"
+ },
+ {
+  "id": "na-469",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“小姐”中“小”的实际调值是___。",
+  "options": [
+   "21",
+   "214",
+   "35",
+   "51"
+  ],
+  "answer": "35",
+  "explain": "姐 vốn là 上声, nay đọc nhẹ. Nhóm này đọc 35 + 轻声.",
+  "source": "Trang 103"
+ },
+ {
+  "id": "na-470",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“姐姐”中前一个“姐”的实际调值是___。",
+  "options": [
+   "21",
+   "214",
+   "35",
+   "51"
+  ],
+  "answer": "21",
+  "explain": "Nhóm 21 + 轻声, như 奶奶, 嫂子, 耳朵.",
+  "source": "Trang 103"
+ },
+ {
+  "id": "na-471",
+  "topic": "音变",
+  "type": "classify",
+  "question": "上声在由上声变来的轻声前，读 35 还是 21？",
+  "options": [
+   "35",
+   "21"
+  ],
+  "items": [
+   {
+    "text": "“想”起",
+    "answer": "35"
+   },
+   {
+    "text": "“哪”里",
+    "answer": "35"
+   },
+   {
+    "text": "“老”鼠",
+    "answer": "35"
+   },
+   {
+    "text": "“嫂”子",
+    "answer": "21"
+   },
+   {
+    "text": "“耳”朵",
+    "answer": "21"
+   },
+   {
+    "text": "“马”虎",
+    "answer": "21"
+   }
+  ],
+  "explain": "Phải nhớ theo từ. 35: 捧起 想起 等等 讲讲 哪里 小姐 老鼠. 21: 姐姐 奶奶 嫂子 毯子 耳朵 马虎.",
+  "source": "Trang 103"
+ },
+ {
+  "id": "na-472",
+  "topic": "音变",
+  "type": "mcq",
+  "question": "“做不好”（可能补语）中的“不”读___。",
+  "options": [
+   "35",
+   "51",
+   "55",
+   "轻声"
+  ],
+  "answer": "轻声",
+  "explain": "不 trong bổ ngữ khả năng đọc nhẹ, như 来不了.",
+  "source": "Trang 104"
+ },
+ {
+  "id": "na-473",
+  "topic": "语调",
+  "type": "mcq",
+  "question": "下列点号中，表示的停顿最短的是___。",
+  "options": [
+   "逗号",
+   "顿号",
+   "分号",
+   "句号"
+  ],
+  "answer": "顿号",
+  "explain": "顿号 < 逗号 < 分号 < 句号.",
+  "source": "Trang 125"
+ },
+ {
+  "id": "na-474",
+  "topic": "语调",
+  "type": "tf",
+  "question": "分号表示的停顿比逗号短。",
+  "answer": "错",
+  "explain": "改正：分号表示的停顿比逗号长。",
+  "source": "Trang 125"
+ },
+ {
+  "id": "na-475",
+  "topic": "语调",
+  "type": "concept",
+  "question": "为了突出某一事物或强调某一观点，在没有标点的地方作的停顿叫___停顿。",
+  "answer": [
+   "逻辑"
+  ],
+  "explain": "Khác với chỗ ngừng do dấu câu thể hiện.",
+  "source": "Trang 125"
+ },
+ {
+  "id": "na-476",
+  "topic": "语调",
+  "type": "concept",
+  "question": "说话、朗读时吐字的快慢叫___。",
+  "answer": [
+   "语速"
+  ],
+  "explain": "Nói nhanh thì ngừng ít, nói chậm thì ngừng nhiều.",
+  "source": "Trang 125"
+ },
+ {
+  "id": "na-477",
+  "topic": "语调",
+  "type": "mcq",
+  "question": "“我看见他笑了”，如果在“他”的后面停顿，意思是___。",
+  "options": [
+   "他笑了",
+   "我笑了",
+   "我和他都笑了",
+   "谁都没笑"
+  ],
+  "answer": "我笑了",
+  "explain": "我看见他｜笑了. Ngừng trước 他 thì nghĩa là 他笑了.",
+  "source": "Trang 124"
+ },
+ {
+  "id": "na-478",
+  "topic": "语调",
+  "type": "mcq",
+  "question": "“他的话讲得十分深刻”中，语法重音一般落在___上。",
+  "options": [
+   "他",
+   "话",
+   "讲",
+   "十分深刻"
+  ],
+  "answer": "十分深刻",
+  "explain": "Bổ ngữ chỉ trạng thái hoặc mức độ thường đọc nhấn.",
+  "source": "Trang 126"
+ },
+ {
+  "id": "na-479",
+  "topic": "语调",
+  "type": "term",
+  "question": "名词解释：逻辑重音",
+  "answer": "为了突出句中的主要思想或强调句中的特殊感情而重读的音。例如“我知道你会唱歌”重读“我”，表示别人不知道。",
+  "source": "Trang 126"
  }
 ]
